@@ -1,0 +1,2408 @@
+{
+  "asOf": "December 12, 2026",
+  "years": [
+    "2025",
+    "2024",
+    "2023",
+    "2022"
+  ],
+  "main": "2024",
+  "charges": [
+    [
+      "all",
+      "All criminal charges"
+    ],
+    [
+      "dwi",
+      "DWI (all levels)",
+      ""
+    ],
+    [
+      "afv",
+      "Assault of a family member (misdemeanor)",
+      ""
+    ],
+    [
+      "strangle",
+      "Family assault by impeding breath",
+      ""
+    ],
+    [
+      "fvprior",
+      "Family assault with a prior conviction",
+      ""
+    ],
+    [
+      "assault",
+      "Assault causing bodily injury (not family)",
+      ""
+    ],
+    [
+      "aggassault",
+      "Aggravated assault",
+      ""
+    ],
+    [
+      "threat",
+      "Terroristic threat against family or household",
+      ""
+    ],
+    [
+      "pg1small",
+      "Drug possession, group 1, under 1 gram",
+      ""
+    ],
+    [
+      "pg1mid",
+      "Drug possession, group 1, 1 to 4 grams",
+      ""
+    ],
+    [
+      "theftlow",
+      "Theft, $100 to $750",
+      ""
+    ],
+    [
+      "theftmid",
+      "Theft, $750 to $2,500",
+      ""
+    ],
+    [
+      "theftfel",
+      "Theft, $2,500 to $30,000",
+      ""
+    ],
+    [
+      "carry",
+      "Unlawful carrying of a weapon",
+      ""
+    ],
+    [
+      "felongun",
+      "Felon in possession of a firearm",
+      ""
+    ],
+    [
+      "trespass",
+      "Criminal trespass",
+      ""
+    ],
+    [
+      "evadefoot",
+      "Evading arrest on foot",
+      ""
+    ],
+    [
+      "evadeveh",
+      "Evading arrest with a vehicle",
+      ""
+    ],
+    [
+      "uumv",
+      "Unauthorized use of a vehicle",
+      ""
+    ],
+    [
+      "burghab",
+      "Burglary of a home",
+      ""
+    ],
+    [
+      "aggrob",
+      "Aggravated robbery",
+      ""
+    ],
+    [
+      "sexassault",
+      "Sexual assault",
+      "sex"
+    ],
+    [
+      "aggsex",
+      "Aggravated sexual assault",
+      "sex"
+    ],
+    [
+      "childsex",
+      "Sexual assault of a child, 14 to 17",
+      "sex"
+    ],
+    [
+      "aggchild",
+      "Aggravated sexual assault of a child",
+      "sex"
+    ],
+    [
+      "superagg",
+      "Super aggravated sexual assault (child under 6)",
+      "sex"
+    ],
+    [
+      "contsex",
+      "Continuous sexual abuse of a child",
+      "sex"
+    ],
+    [
+      "indcontact",
+      "Indecency with a child by contact",
+      "sex"
+    ],
+    [
+      "indexpose",
+      "Indecency with a child by exposure",
+      "sex"
+    ],
+    [
+      "childinj",
+      "Injury to a child",
+      "child"
+    ],
+    [
+      "endanger",
+      "Endangering or abandoning a child",
+      "child"
+    ]
+  ],
+  "byYear": {
+    "y2025": {
+      "all": {
+        "total": 97210,
+        "dis": 44446,
+        "o": {
+          "dismissed": 41008,
+          "pti": 3438,
+          "cleared": 790,
+          "tied": 10459,
+          "deferred": 6681,
+          "lesser": 5721,
+          "convicted": 18401,
+          "other": 442,
+          "ptiopen": 2339,
+          "pending": 7931
+        },
+        "medDismissed": 3,
+        "medPti": 6.6
+      },
+      "dwi": {
+        "total": 12383,
+        "dis": 3053,
+        "o": {
+          "dismissed": 2367,
+          "pti": 686,
+          "cleared": 30,
+          "tied": 207,
+          "deferred": 317,
+          "lesser": 358,
+          "convicted": 5422,
+          "other": -1,
+          "ptiopen": 1739,
+          "pending": 1252
+        },
+        "medDismissed": 4.7,
+        "medPti": 17.5
+      },
+      "afv": {
+        "total": 5511,
+        "dis": 3870,
+        "o": {
+          "dismissed": 3682,
+          "pti": 188,
+          "cleared": 14,
+          "tied": 206,
+          "deferred": 272,
+          "lesser": 10,
+          "convicted": 612,
+          "other": -1,
+          "ptiopen": 45,
+          "pending": 480
+        },
+        "medDismissed": 4.4,
+        "medPti": 6.9
+      },
+      "strangle": {
+        "total": 2166,
+        "dis": 767,
+        "o": {
+          "dismissed": 754,
+          "pti": 13,
+          "cleared": 60,
+          "tied": 316,
+          "deferred": 341,
+          "lesser": 344,
+          "convicted": 138,
+          "other": -1,
+          "ptiopen": 10,
+          "pending": 183
+        },
+        "medDismissed": 5.4,
+        "medPti": 12.2
+      },
+      "fvprior": {
+        "total": 1475,
+        "dis": 512,
+        "o": {
+          "dismissed": 511,
+          "pti": -1,
+          "cleared": 25,
+          "tied": 207,
+          "deferred": 186,
+          "lesser": 323,
+          "convicted": 126,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 87
+        },
+        "medDismissed": 3.4,
+        "medPti": null
+      },
+      "assault": {
+        "total": 2744,
+        "dis": 1858,
+        "o": {
+          "dismissed": 1693,
+          "pti": 165,
+          "cleared": -1,
+          "tied": 104,
+          "deferred": 135,
+          "lesser": -1,
+          "convicted": 383,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 240
+        },
+        "medDismissed": 4.3,
+        "medPti": 6.1
+      },
+      "aggassault": {
+        "total": 5050,
+        "dis": 1545,
+        "o": {
+          "dismissed": 1521,
+          "pti": 24,
+          "cleared": 188,
+          "tied": 760,
+          "deferred": 840,
+          "lesser": 938,
+          "convicted": 326,
+          "other": 89,
+          "ptiopen": 20,
+          "pending": 344
+        },
+        "medDismissed": 4,
+        "medPti": 8.6
+      },
+      "threat": {
+        "total": 886,
+        "dis": 580,
+        "o": {
+          "dismissed": 560,
+          "pti": 20,
+          "cleared": -1,
+          "tied": 38,
+          "deferred": 34,
+          "lesser": 0,
+          "convicted": 165,
+          "other": 0,
+          "ptiopen": -1,
+          "pending": 63
+        },
+        "medDismissed": 3.4,
+        "medPti": 4.8
+      },
+      "pg1small": {
+        "total": 4008,
+        "dis": 2049,
+        "o": {
+          "dismissed": 1860,
+          "pti": 189,
+          "cleared": 11,
+          "tied": 714,
+          "deferred": 182,
+          "lesser": 29,
+          "convicted": 779,
+          "other": -1,
+          "ptiopen": 152,
+          "pending": 83
+        },
+        "medDismissed": 1.2,
+        "medPti": 13.2
+      },
+      "pg1mid": {
+        "total": 1762,
+        "dis": 793,
+        "o": {
+          "dismissed": 696,
+          "pti": 97,
+          "cleared": -1,
+          "tied": 332,
+          "deferred": 156,
+          "lesser": 218,
+          "convicted": 109,
+          "other": -1,
+          "ptiopen": 94,
+          "pending": 54
+        },
+        "medDismissed": 1.8,
+        "medPti": 13.5
+      },
+      "theftlow": {
+        "total": 3002,
+        "dis": 1946,
+        "o": {
+          "dismissed": 1708,
+          "pti": 238,
+          "cleared": 0,
+          "tied": 76,
+          "deferred": 63,
+          "lesser": 0,
+          "convicted": 603,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 309
+        },
+        "medDismissed": 3.1,
+        "medPti": 3.8
+      },
+      "theftmid": {
+        "total": 795,
+        "dis": 466,
+        "o": {
+          "dismissed": 435,
+          "pti": 31,
+          "cleared": -1,
+          "tied": 33,
+          "deferred": 34,
+          "lesser": 0,
+          "convicted": 147,
+          "other": 0,
+          "ptiopen": -1,
+          "pending": 109
+        },
+        "medDismissed": 3.2,
+        "medPti": 6
+      },
+      "theftfel": {
+        "total": 1142,
+        "dis": 338,
+        "o": {
+          "dismissed": 330,
+          "pti": -1,
+          "cleared": -1,
+          "tied": 182,
+          "deferred": 126,
+          "lesser": 58,
+          "convicted": 281,
+          "other": -1,
+          "ptiopen": 12,
+          "pending": 134
+        },
+        "medDismissed": 2.9,
+        "medPti": null
+      },
+      "carry": {
+        "total": 3147,
+        "dis": 2196,
+        "o": {
+          "dismissed": 1887,
+          "pti": 309,
+          "cleared": -1,
+          "tied": 479,
+          "deferred": 81,
+          "lesser": 31,
+          "convicted": 228,
+          "other": 0,
+          "ptiopen": 26,
+          "pending": 105
+        },
+        "medDismissed": 2.8,
+        "medPti": 4.9
+      },
+      "felongun": {
+        "total": 1355,
+        "dis": 283,
+        "o": {
+          "dismissed": 283,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 334,
+          "deferred": 163,
+          "lesser": 160,
+          "convicted": 318,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 81
+        },
+        "medDismissed": 3,
+        "medPti": null
+      },
+      "trespass": {
+        "total": 3951,
+        "dis": 2870,
+        "o": {
+          "dismissed": 2780,
+          "pti": 90,
+          "cleared": 0,
+          "tied": 129,
+          "deferred": 11,
+          "lesser": -1,
+          "convicted": 705,
+          "other": 0,
+          "ptiopen": -1,
+          "pending": 233
+        },
+        "medDismissed": 1.9,
+        "medPti": 4.6
+      },
+      "evadefoot": {
+        "total": 1808,
+        "dis": 990,
+        "o": {
+          "dismissed": 931,
+          "pti": 59,
+          "cleared": -1,
+          "tied": 208,
+          "deferred": 41,
+          "lesser": -1,
+          "convicted": 408,
+          "other": 0,
+          "ptiopen": -1,
+          "pending": 151
+        },
+        "medDismissed": 2.1,
+        "medPti": 5.6
+      },
+      "evadeveh": {
+        "total": 1934,
+        "dis": 401,
+        "o": {
+          "dismissed": 368,
+          "pti": 33,
+          "cleared": 13,
+          "tied": 400,
+          "deferred": 466,
+          "lesser": 253,
+          "convicted": 288,
+          "other": 14,
+          "ptiopen": 19,
+          "pending": 80
+        },
+        "medDismissed": 2.3,
+        "medPti": 8
+      },
+      "uumv": {
+        "total": 1391,
+        "dis": 370,
+        "o": {
+          "dismissed": 368,
+          "pti": -1,
+          "cleared": -1,
+          "tied": 339,
+          "deferred": 96,
+          "lesser": 50,
+          "convicted": 484,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 41
+        },
+        "medDismissed": 2,
+        "medPti": null
+      },
+      "burghab": {
+        "total": 819,
+        "dis": 218,
+        "o": {
+          "dismissed": 212,
+          "pti": -1,
+          "cleared": -1,
+          "tied": 122,
+          "deferred": 115,
+          "lesser": 183,
+          "convicted": 121,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 45
+        },
+        "medDismissed": 3.1,
+        "medPti": null
+      },
+      "aggrob": {
+        "total": 1062,
+        "dis": 170,
+        "o": {
+          "dismissed": 170,
+          "pti": 0,
+          "cleared": 10,
+          "tied": 192,
+          "deferred": 203,
+          "lesser": 134,
+          "convicted": 188,
+          "other": 11,
+          "ptiopen": 0,
+          "pending": 154
+        },
+        "medDismissed": 4.1,
+        "medPti": null
+      },
+      "sexassault": {
+        "total": 200,
+        "dis": 40,
+        "o": {
+          "dismissed": 40,
+          "pti": 0,
+          "cleared": 11,
+          "tied": 28,
+          "deferred": 28,
+          "lesser": 11,
+          "convicted": 20,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 61
+        },
+        "medDismissed": 5.5,
+        "medPti": null
+      },
+      "aggsex": {
+        "total": 66,
+        "dis": 16,
+        "o": {
+          "dismissed": 16,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 14,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": -1,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 17
+        },
+        "medDismissed": 6.8,
+        "medPti": null
+      },
+      "childsex": {
+        "total": 176,
+        "dis": 18,
+        "o": {
+          "dismissed": 18,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 25,
+          "deferred": 14,
+          "lesser": -1,
+          "convicted": 40,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 72
+        },
+        "medDismissed": 10.1,
+        "medPti": null
+      },
+      "aggchild": {
+        "total": 208,
+        "dis": 29,
+        "o": {
+          "dismissed": 29,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 17,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": 34,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 108
+        },
+        "medDismissed": 6.4,
+        "medPti": null
+      },
+      "superagg": {
+        "total": 29,
+        "dis": -1,
+        "o": {
+          "dismissed": -1,
+          "pti": 0,
+          "cleared": -1,
+          "tied": -1,
+          "deferred": 0,
+          "lesser": -1,
+          "convicted": -1,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 16
+        },
+        "medDismissed": null,
+        "medPti": null
+      },
+      "contsex": {
+        "total": 212,
+        "dis": 17,
+        "o": {
+          "dismissed": 17,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 11,
+          "deferred": 10,
+          "lesser": 12,
+          "convicted": 15,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 143
+        },
+        "medDismissed": 10.9,
+        "medPti": null
+      },
+      "indcontact": {
+        "total": 278,
+        "dis": 46,
+        "o": {
+          "dismissed": 46,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 24,
+          "deferred": 29,
+          "lesser": -1,
+          "convicted": 32,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 138
+        },
+        "medDismissed": 10.5,
+        "medPti": null
+      },
+      "indexpose": {
+        "total": 69,
+        "dis": 11,
+        "o": {
+          "dismissed": 11,
+          "pti": 0,
+          "cleared": -1,
+          "tied": -1,
+          "deferred": -1,
+          "lesser": 10,
+          "convicted": -1,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 20
+        },
+        "medDismissed": 2.7,
+        "medPti": null
+      },
+      "childinj": {
+        "total": 570,
+        "dis": 202,
+        "o": {
+          "dismissed": 196,
+          "pti": -1,
+          "cleared": 39,
+          "tied": 83,
+          "deferred": 76,
+          "lesser": 61,
+          "convicted": 24,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 69
+        },
+        "medDismissed": 4.5,
+        "medPti": null
+      },
+      "endanger": {
+        "total": 303,
+        "dis": 139,
+        "o": {
+          "dismissed": 128,
+          "pti": 11,
+          "cleared": 13,
+          "tied": 49,
+          "deferred": 50,
+          "lesser": 10,
+          "convicted": 15,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 21
+        },
+        "medDismissed": 3.6,
+        "medPti": 9.9
+      }
+    },
+    "y2024": {
+      "all": {
+        "total": 100236,
+        "dis": 47479,
+        "o": {
+          "dismissed": 41173,
+          "pti": 6306,
+          "cleared": 941,
+          "tied": 13040,
+          "deferred": 6902,
+          "lesser": 6416,
+          "convicted": 20043,
+          "other": 598,
+          "ptiopen": 209,
+          "pending": 4608
+        },
+        "medDismissed": 4.4,
+        "medPti": 10.8
+      },
+      "dwi": {
+        "total": 12598,
+        "dis": 4819,
+        "o": {
+          "dismissed": 2766,
+          "pti": 2053,
+          "cleared": 24,
+          "tied": 199,
+          "deferred": 241,
+          "lesser": 354,
+          "convicted": 6107,
+          "other": 39,
+          "ptiopen": 62,
+          "pending": 753
+        },
+        "medDismissed": 7.9,
+        "medPti": 18.3
+      },
+      "afv": {
+        "total": 6173,
+        "dis": 4499,
+        "o": {
+          "dismissed": 4171,
+          "pti": 328,
+          "cleared": 21,
+          "tied": 242,
+          "deferred": 312,
+          "lesser": -1,
+          "convicted": 667,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 413
+        },
+        "medDismissed": 5.6,
+        "medPti": 11.7
+      },
+      "strangle": {
+        "total": 2253,
+        "dis": 848,
+        "o": {
+          "dismissed": 822,
+          "pti": 26,
+          "cleared": 68,
+          "tied": 317,
+          "deferred": 339,
+          "lesser": 452,
+          "convicted": 145,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 70
+        },
+        "medDismissed": 6,
+        "medPti": 11.7
+      },
+      "fvprior": {
+        "total": 1638,
+        "dis": 599,
+        "o": {
+          "dismissed": 593,
+          "pti": -1,
+          "cleared": 31,
+          "tied": 252,
+          "deferred": 212,
+          "lesser": 364,
+          "convicted": 144,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 30
+        },
+        "medDismissed": 4.2,
+        "medPti": null
+      },
+      "assault": {
+        "total": 2755,
+        "dis": 1821,
+        "o": {
+          "dismissed": 1637,
+          "pti": 184,
+          "cleared": 11,
+          "tied": 169,
+          "deferred": 150,
+          "lesser": -1,
+          "convicted": 413,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 177
+        },
+        "medDismissed": 5.2,
+        "medPti": 6.3
+      },
+      "aggassault": {
+        "total": 5623,
+        "dis": 1877,
+        "o": {
+          "dismissed": 1820,
+          "pti": 57,
+          "cleared": 196,
+          "tied": 999,
+          "deferred": 823,
+          "lesser": 1066,
+          "convicted": 393,
+          "other": 98,
+          "ptiopen": -1,
+          "pending": 164
+        },
+        "medDismissed": 5.1,
+        "medPti": 9.7
+      },
+      "threat": {
+        "total": 1154,
+        "dis": 844,
+        "o": {
+          "dismissed": 783,
+          "pti": 61,
+          "cleared": -1,
+          "tied": 72,
+          "deferred": 33,
+          "lesser": 0,
+          "convicted": 143,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 59
+        },
+        "medDismissed": 4.1,
+        "medPti": 5.2
+      },
+      "pg1small": {
+        "total": 3648,
+        "dis": 1745,
+        "o": {
+          "dismissed": 1406,
+          "pti": 339,
+          "cleared": -1,
+          "tied": 753,
+          "deferred": 183,
+          "lesser": 54,
+          "convicted": 797,
+          "other": 20,
+          "ptiopen": 38,
+          "pending": 49
+        },
+        "medDismissed": 3.2,
+        "medPti": 14.3
+      },
+      "pg1mid": {
+        "total": 1828,
+        "dis": 768,
+        "o": {
+          "dismissed": 599,
+          "pti": 169,
+          "cleared": -1,
+          "tied": 394,
+          "deferred": 186,
+          "lesser": 267,
+          "convicted": 165,
+          "other": -1,
+          "ptiopen": 23,
+          "pending": 18
+        },
+        "medDismissed": 2.8,
+        "medPti": 14.5
+      },
+      "theftlow": {
+        "total": 3025,
+        "dis": 1949,
+        "o": {
+          "dismissed": 1610,
+          "pti": 339,
+          "cleared": 0,
+          "tied": 109,
+          "deferred": 74,
+          "lesser": -1,
+          "convicted": 655,
+          "other": 0,
+          "ptiopen": -1,
+          "pending": 235
+        },
+        "medDismissed": 3.9,
+        "medPti": 4.3
+      },
+      "theftmid": {
+        "total": 793,
+        "dis": 486,
+        "o": {
+          "dismissed": 427,
+          "pti": 59,
+          "cleared": 0,
+          "tied": 39,
+          "deferred": 30,
+          "lesser": -1,
+          "convicted": 181,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 55
+        },
+        "medDismissed": 4.5,
+        "medPti": 4.4
+      },
+      "theftfel": {
+        "total": 1031,
+        "dis": 354,
+        "o": {
+          "dismissed": 331,
+          "pti": 23,
+          "cleared": -1,
+          "tied": 163,
+          "deferred": 110,
+          "lesser": 56,
+          "convicted": 290,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 46
+        },
+        "medDismissed": 5.6,
+        "medPti": 7.9
+      },
+      "carry": {
+        "total": 3704,
+        "dis": 2394,
+        "o": {
+          "dismissed": 1947,
+          "pti": 447,
+          "cleared": 11,
+          "tied": 677,
+          "deferred": 126,
+          "lesser": 39,
+          "convicted": 367,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 80
+        },
+        "medDismissed": 3.7,
+        "medPti": 5
+      },
+      "felongun": {
+        "total": 1339,
+        "dis": 304,
+        "o": {
+          "dismissed": 304,
+          "pti": 0,
+          "cleared": 17,
+          "tied": 365,
+          "deferred": 126,
+          "lesser": 138,
+          "convicted": 350,
+          "other": 10,
+          "ptiopen": 0,
+          "pending": 29
+        },
+        "medDismissed": 3.8,
+        "medPti": null
+      },
+      "trespass": {
+        "total": 3507,
+        "dis": 2435,
+        "o": {
+          "dismissed": 2303,
+          "pti": 132,
+          "cleared": -1,
+          "tied": 143,
+          "deferred": 15,
+          "lesser": -1,
+          "convicted": 719,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 189
+        },
+        "medDismissed": 3,
+        "medPti": 4.7
+      },
+      "evadefoot": {
+        "total": 2080,
+        "dis": 1043,
+        "o": {
+          "dismissed": 974,
+          "pti": 69,
+          "cleared": 0,
+          "tied": 370,
+          "deferred": 46,
+          "lesser": -1,
+          "convicted": 511,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 107
+        },
+        "medDismissed": 3.6,
+        "medPti": 4.8
+      },
+      "evadeveh": {
+        "total": 1869,
+        "dis": 418,
+        "o": {
+          "dismissed": 360,
+          "pti": 58,
+          "cleared": -1,
+          "tied": 439,
+          "deferred": 432,
+          "lesser": 237,
+          "convicted": 280,
+          "other": 21,
+          "ptiopen": -1,
+          "pending": 30
+        },
+        "medDismissed": 3.7,
+        "medPti": 9.8
+      },
+      "uumv": {
+        "total": 1589,
+        "dis": 414,
+        "o": {
+          "dismissed": 395,
+          "pti": 19,
+          "cleared": -1,
+          "tied": 402,
+          "deferred": 115,
+          "lesser": 72,
+          "convicted": 542,
+          "other": 11,
+          "ptiopen": -1,
+          "pending": 23
+        },
+        "medDismissed": 2.7,
+        "medPti": 8
+      },
+      "burghab": {
+        "total": 839,
+        "dis": 250,
+        "o": {
+          "dismissed": 246,
+          "pti": -1,
+          "cleared": 15,
+          "tied": 149,
+          "deferred": 118,
+          "lesser": 198,
+          "convicted": 72,
+          "other": 17,
+          "ptiopen": 0,
+          "pending": 20
+        },
+        "medDismissed": 4.8,
+        "medPti": null
+      },
+      "aggrob": {
+        "total": 1276,
+        "dis": 173,
+        "o": {
+          "dismissed": 173,
+          "pti": 0,
+          "cleared": 25,
+          "tied": 349,
+          "deferred": 184,
+          "lesser": 170,
+          "convicted": 302,
+          "other": 21,
+          "ptiopen": 0,
+          "pending": 52
+        },
+        "medDismissed": 6.2,
+        "medPti": null
+      },
+      "sexassault": {
+        "total": 318,
+        "dis": 82,
+        "o": {
+          "dismissed": 82,
+          "pti": 0,
+          "cleared": 20,
+          "tied": 68,
+          "deferred": 36,
+          "lesser": 23,
+          "convicted": 34,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 50
+        },
+        "medDismissed": 12.1,
+        "medPti": null
+      },
+      "aggsex": {
+        "total": 102,
+        "dis": 17,
+        "o": {
+          "dismissed": 17,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 34,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": 24,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 11
+        },
+        "medDismissed": 8.1,
+        "medPti": null
+      },
+      "childsex": {
+        "total": 172,
+        "dis": 21,
+        "o": {
+          "dismissed": 21,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 47,
+          "deferred": 35,
+          "lesser": -1,
+          "convicted": 34,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 29
+        },
+        "medDismissed": 11.2,
+        "medPti": null
+      },
+      "aggchild": {
+        "total": 243,
+        "dis": 40,
+        "o": {
+          "dismissed": 40,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 42,
+          "deferred": 22,
+          "lesser": 14,
+          "convicted": 59,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 65
+        },
+        "medDismissed": 13.7,
+        "medPti": null
+      },
+      "superagg": {
+        "total": 28,
+        "dis": -1,
+        "o": {
+          "dismissed": -1,
+          "pti": 0,
+          "cleared": 0,
+          "tied": -1,
+          "deferred": 0,
+          "lesser": -1,
+          "convicted": -1,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 10
+        },
+        "medDismissed": null,
+        "medPti": null
+      },
+      "contsex": {
+        "total": 156,
+        "dis": 20,
+        "o": {
+          "dismissed": 20,
+          "pti": 0,
+          "cleared": 0,
+          "tied": 12,
+          "deferred": -1,
+          "lesser": 24,
+          "convicted": 31,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 62
+        },
+        "medDismissed": 17.4,
+        "medPti": null
+      },
+      "indcontact": {
+        "total": 292,
+        "dis": 60,
+        "o": {
+          "dismissed": 60,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 50,
+          "deferred": 36,
+          "lesser": 10,
+          "convicted": 51,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 74
+        },
+        "medDismissed": 14.8,
+        "medPti": null
+      },
+      "indexpose": {
+        "total": 52,
+        "dis": 11,
+        "o": {
+          "dismissed": 11,
+          "pti": 0,
+          "cleared": -1,
+          "tied": -1,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": -1,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 8.7,
+        "medPti": null
+      },
+      "childinj": {
+        "total": 628,
+        "dis": 259,
+        "o": {
+          "dismissed": 240,
+          "pti": 19,
+          "cleared": 30,
+          "tied": 121,
+          "deferred": 98,
+          "lesser": 61,
+          "convicted": 35,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 20
+        },
+        "medDismissed": 4.9,
+        "medPti": 11
+      },
+      "endanger": {
+        "total": 247,
+        "dis": 113,
+        "o": {
+          "dismissed": 91,
+          "pti": 22,
+          "cleared": -1,
+          "tied": 48,
+          "deferred": 44,
+          "lesser": -1,
+          "convicted": 19,
+          "other": 0,
+          "ptiopen": -1,
+          "pending": -1
+        },
+        "medDismissed": 3.7,
+        "medPti": 11
+      }
+    },
+    "y2023": {
+      "all": {
+        "total": 96949,
+        "dis": 45880,
+        "o": {
+          "dismissed": 40017,
+          "pti": 5863,
+          "cleared": 886,
+          "tied": 12767,
+          "deferred": 7035,
+          "lesser": 6017,
+          "convicted": 19903,
+          "other": 693,
+          "ptiopen": 79,
+          "pending": 3689
+        },
+        "medDismissed": 5.4,
+        "medPti": 9.8
+      },
+      "dwi": {
+        "total": 11932,
+        "dis": 4960,
+        "o": {
+          "dismissed": 3600,
+          "pti": 1360,
+          "cleared": 15,
+          "tied": 146,
+          "deferred": 102,
+          "lesser": 253,
+          "convicted": 5699,
+          "other": 71,
+          "ptiopen": 20,
+          "pending": 666
+        },
+        "medDismissed": 11.3,
+        "medPti": 16.6
+      },
+      "afv": {
+        "total": 6271,
+        "dis": 4796,
+        "o": {
+          "dismissed": 4311,
+          "pti": 485,
+          "cleared": 12,
+          "tied": 261,
+          "deferred": 282,
+          "lesser": -1,
+          "convicted": 600,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 306
+        },
+        "medDismissed": 5.8,
+        "medPti": 9
+      },
+      "strangle": {
+        "total": 2022,
+        "dis": 778,
+        "o": {
+          "dismissed": 721,
+          "pti": 57,
+          "cleared": 41,
+          "tied": 287,
+          "deferred": 349,
+          "lesser": 385,
+          "convicted": 120,
+          "other": 14,
+          "ptiopen": 0,
+          "pending": 48
+        },
+        "medDismissed": 7.1,
+        "medPti": 11.2
+      },
+      "fvprior": {
+        "total": 1628,
+        "dis": 571,
+        "o": {
+          "dismissed": 566,
+          "pti": -1,
+          "cleared": 31,
+          "tied": 258,
+          "deferred": 183,
+          "lesser": 397,
+          "convicted": 158,
+          "other": 12,
+          "ptiopen": 0,
+          "pending": 18
+        },
+        "medDismissed": 5.5,
+        "medPti": null
+      },
+      "assault": {
+        "total": 2368,
+        "dis": 1647,
+        "o": {
+          "dismissed": 1467,
+          "pti": 180,
+          "cleared": -1,
+          "tied": 100,
+          "deferred": 131,
+          "lesser": -1,
+          "convicted": 363,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 119
+        },
+        "medDismissed": 6.4,
+        "medPti": 8.2
+      },
+      "aggassault": {
+        "total": 5551,
+        "dis": 1936,
+        "o": {
+          "dismissed": 1856,
+          "pti": 80,
+          "cleared": 144,
+          "tied": 948,
+          "deferred": 863,
+          "lesser": 1012,
+          "convicted": 471,
+          "other": 84,
+          "ptiopen": 0,
+          "pending": 93
+        },
+        "medDismissed": 5.8,
+        "medPti": 12.6
+      },
+      "threat": {
+        "total": 1299,
+        "dis": 946,
+        "o": {
+          "dismissed": 884,
+          "pti": 62,
+          "cleared": 0,
+          "tied": 76,
+          "deferred": 38,
+          "lesser": 0,
+          "convicted": 180,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 58
+        },
+        "medDismissed": 5.1,
+        "medPti": 7.6
+      },
+      "pg1small": {
+        "total": 2241,
+        "dis": 1122,
+        "o": {
+          "dismissed": 930,
+          "pti": 192,
+          "cleared": -1,
+          "tied": 467,
+          "deferred": 126,
+          "lesser": 28,
+          "convicted": 447,
+          "other": 19,
+          "ptiopen": 18,
+          "pending": 12
+        },
+        "medDismissed": 3,
+        "medPti": 16.1
+      },
+      "pg1mid": {
+        "total": 1330,
+        "dis": 522,
+        "o": {
+          "dismissed": 411,
+          "pti": 111,
+          "cleared": -1,
+          "tied": 331,
+          "deferred": 149,
+          "lesser": 174,
+          "convicted": 130,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 11
+        },
+        "medDismissed": 3.4,
+        "medPti": 15.9
+      },
+      "theftlow": {
+        "total": 2849,
+        "dis": 1869,
+        "o": {
+          "dismissed": 1583,
+          "pti": 286,
+          "cleared": 0,
+          "tied": 82,
+          "deferred": 64,
+          "lesser": 0,
+          "convicted": 614,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 212
+        },
+        "medDismissed": 5.1,
+        "medPti": 5.3
+      },
+      "theftmid": {
+        "total": 759,
+        "dis": 467,
+        "o": {
+          "dismissed": 414,
+          "pti": 53,
+          "cleared": 0,
+          "tied": 33,
+          "deferred": 30,
+          "lesser": 0,
+          "convicted": 175,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 50
+        },
+        "medDismissed": 6.2,
+        "medPti": 6.5
+      },
+      "theftfel": {
+        "total": 1214,
+        "dis": 355,
+        "o": {
+          "dismissed": 310,
+          "pti": 45,
+          "cleared": -1,
+          "tied": 244,
+          "deferred": 143,
+          "lesser": 80,
+          "convicted": 333,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 42
+        },
+        "medDismissed": 6.9,
+        "medPti": 10.7
+      },
+      "carry": {
+        "total": 3897,
+        "dis": 2516,
+        "o": {
+          "dismissed": 2067,
+          "pti": 449,
+          "cleared": -1,
+          "tied": 708,
+          "deferred": 130,
+          "lesser": 69,
+          "convicted": 404,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 60
+        },
+        "medDismissed": 4.1,
+        "medPti": 5.6
+      },
+      "felongun": {
+        "total": 1493,
+        "dis": 355,
+        "o": {
+          "dismissed": 354,
+          "pti": -1,
+          "cleared": 11,
+          "tied": 357,
+          "deferred": 157,
+          "lesser": 150,
+          "convicted": 429,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 26
+        },
+        "medDismissed": 5.4,
+        "medPti": null
+      },
+      "trespass": {
+        "total": 3410,
+        "dis": 2341,
+        "o": {
+          "dismissed": 2210,
+          "pti": 131,
+          "cleared": -1,
+          "tied": 127,
+          "deferred": 20,
+          "lesser": 0,
+          "convicted": 732,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 186
+        },
+        "medDismissed": 3.8,
+        "medPti": 5
+      },
+      "evadefoot": {
+        "total": 2067,
+        "dis": 1004,
+        "o": {
+          "dismissed": 923,
+          "pti": 81,
+          "cleared": -1,
+          "tied": 391,
+          "deferred": 59,
+          "lesser": -1,
+          "convicted": 511,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 93
+        },
+        "medDismissed": 4.6,
+        "medPti": 5.4
+      },
+      "evadeveh": {
+        "total": 2157,
+        "dis": 377,
+        "o": {
+          "dismissed": 298,
+          "pti": 79,
+          "cleared": -1,
+          "tied": 511,
+          "deferred": 545,
+          "lesser": 204,
+          "convicted": 456,
+          "other": 24,
+          "ptiopen": -1,
+          "pending": 31
+        },
+        "medDismissed": 3.8,
+        "medPti": 10.7
+      },
+      "uumv": {
+        "total": 1998,
+        "dis": 447,
+        "o": {
+          "dismissed": 419,
+          "pti": 28,
+          "cleared": 10,
+          "tied": 561,
+          "deferred": 177,
+          "lesser": 69,
+          "convicted": 684,
+          "other": 24,
+          "ptiopen": -1,
+          "pending": 24
+        },
+        "medDismissed": 3.1,
+        "medPti": 8.6
+      },
+      "burghab": {
+        "total": 856,
+        "dis": 246,
+        "o": {
+          "dismissed": 238,
+          "pti": -1,
+          "cleared": -1,
+          "tied": 138,
+          "deferred": 114,
+          "lesser": 177,
+          "convicted": 140,
+          "other": 14,
+          "ptiopen": 0,
+          "pending": 19
+        },
+        "medDismissed": 5.4,
+        "medPti": null
+      },
+      "aggrob": {
+        "total": 1589,
+        "dis": 257,
+        "o": {
+          "dismissed": 256,
+          "pti": -1,
+          "cleared": 22,
+          "tied": 387,
+          "deferred": 256,
+          "lesser": 221,
+          "convicted": 359,
+          "other": 40,
+          "ptiopen": 0,
+          "pending": 47
+        },
+        "medDismissed": 7.6,
+        "medPti": null
+      },
+      "sexassault": {
+        "total": 217,
+        "dis": 44,
+        "o": {
+          "dismissed": 44,
+          "pti": 0,
+          "cleared": 10,
+          "tied": 62,
+          "deferred": 26,
+          "lesser": 13,
+          "convicted": 37,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 24
+        },
+        "medDismissed": 14.5,
+        "medPti": null
+      },
+      "aggsex": {
+        "total": 114,
+        "dis": 14,
+        "o": {
+          "dismissed": 14,
+          "pti": 0,
+          "cleared": 0,
+          "tied": 44,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": 33,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 13.2,
+        "medPti": null
+      },
+      "childsex": {
+        "total": 113,
+        "dis": 11,
+        "o": {
+          "dismissed": 11,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 33,
+          "deferred": 19,
+          "lesser": -1,
+          "convicted": 25,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": 20
+        },
+        "medDismissed": 12.7,
+        "medPti": null
+      },
+      "aggchild": {
+        "total": 207,
+        "dis": 28,
+        "o": {
+          "dismissed": 28,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 47,
+          "deferred": 22,
+          "lesser": 17,
+          "convicted": 44,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 43
+        },
+        "medDismissed": 16,
+        "medPti": null
+      },
+      "superagg": {
+        "total": 23,
+        "dis": -1,
+        "o": {
+          "dismissed": -1,
+          "pti": 0,
+          "cleared": 0,
+          "tied": -1,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": -1,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": null,
+        "medPti": null
+      },
+      "contsex": {
+        "total": 210,
+        "dis": 28,
+        "o": {
+          "dismissed": 28,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 28,
+          "deferred": -1,
+          "lesser": 37,
+          "convicted": 35,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 68
+        },
+        "medDismissed": 20.1,
+        "medPti": null
+      },
+      "indcontact": {
+        "total": 268,
+        "dis": 46,
+        "o": {
+          "dismissed": 46,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 53,
+          "deferred": 49,
+          "lesser": -1,
+          "convicted": 57,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 47
+        },
+        "medDismissed": 17.5,
+        "medPti": null
+      },
+      "indexpose": {
+        "total": 59,
+        "dis": -1,
+        "o": {
+          "dismissed": -1,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 12,
+          "deferred": 12,
+          "lesser": -1,
+          "convicted": 12,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": null,
+        "medPti": null
+      },
+      "childinj": {
+        "total": 658,
+        "dis": 282,
+        "o": {
+          "dismissed": 234,
+          "pti": 48,
+          "cleared": 30,
+          "tied": 110,
+          "deferred": 119,
+          "lesser": 61,
+          "convicted": 39,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 14
+        },
+        "medDismissed": 7.1,
+        "medPti": 11.2
+      },
+      "endanger": {
+        "total": 237,
+        "dis": 86,
+        "o": {
+          "dismissed": 64,
+          "pti": 22,
+          "cleared": 13,
+          "tied": 57,
+          "deferred": 45,
+          "lesser": -1,
+          "convicted": 23,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 4.2,
+        "medPti": 10
+      }
+    },
+    "y2022": {
+      "all": {
+        "total": 92252,
+        "dis": 43953,
+        "o": {
+          "dismissed": 38623,
+          "pti": 5330,
+          "cleared": 656,
+          "tied": 12230,
+          "deferred": 6566,
+          "lesser": 5856,
+          "convicted": 19082,
+          "other": 706,
+          "ptiopen": 66,
+          "pending": 3137
+        },
+        "medDismissed": 7,
+        "medPti": 12.8
+      },
+      "dwi": {
+        "total": 12029,
+        "dis": 5196,
+        "o": {
+          "dismissed": 4047,
+          "pti": 1149,
+          "cleared": 11,
+          "tied": 168,
+          "deferred": 47,
+          "lesser": 273,
+          "convicted": 5659,
+          "other": 95,
+          "ptiopen": 20,
+          "pending": 560
+        },
+        "medDismissed": 14.1,
+        "medPti": 17
+      },
+      "afv": {
+        "total": 5621,
+        "dis": 4319,
+        "o": {
+          "dismissed": 3863,
+          "pti": 456,
+          "cleared": 12,
+          "tied": 185,
+          "deferred": 235,
+          "lesser": -1,
+          "convicted": 553,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 302
+        },
+        "medDismissed": 8,
+        "medPti": 10.9
+      },
+      "strangle": {
+        "total": 1827,
+        "dis": 721,
+        "o": {
+          "dismissed": 659,
+          "pti": 62,
+          "cleared": 29,
+          "tied": 245,
+          "deferred": 314,
+          "lesser": 370,
+          "convicted": 98,
+          "other": 13,
+          "ptiopen": -1,
+          "pending": 36
+        },
+        "medDismissed": 8.1,
+        "medPti": 17
+      },
+      "fvprior": {
+        "total": 1567,
+        "dis": 502,
+        "o": {
+          "dismissed": 493,
+          "pti": -1,
+          "cleared": 15,
+          "tied": 276,
+          "deferred": 178,
+          "lesser": 388,
+          "convicted": 181,
+          "other": 15,
+          "ptiopen": 0,
+          "pending": 12
+        },
+        "medDismissed": 6.7,
+        "medPti": null
+      },
+      "assault": {
+        "total": 2179,
+        "dis": 1565,
+        "o": {
+          "dismissed": 1389,
+          "pti": 176,
+          "cleared": -1,
+          "tied": 73,
+          "deferred": 91,
+          "lesser": -1,
+          "convicted": 331,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 108
+        },
+        "medDismissed": 8,
+        "medPti": 11
+      },
+      "aggassault": {
+        "total": 5383,
+        "dis": 1822,
+        "o": {
+          "dismissed": 1745,
+          "pti": 77,
+          "cleared": 113,
+          "tied": 947,
+          "deferred": 854,
+          "lesser": 999,
+          "convicted": 494,
+          "other": 69,
+          "ptiopen": -1,
+          "pending": 84
+        },
+        "medDismissed": 8.1,
+        "medPti": 12.7
+      },
+      "threat": {
+        "total": 1207,
+        "dis": 901,
+        "o": {
+          "dismissed": 828,
+          "pti": 73,
+          "cleared": 0,
+          "tied": 68,
+          "deferred": 23,
+          "lesser": 0,
+          "convicted": 163,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 50
+        },
+        "medDismissed": 7.1,
+        "medPti": 8.1
+      },
+      "pg1small": {
+        "total": 3212,
+        "dis": 1399,
+        "o": {
+          "dismissed": 1034,
+          "pti": 365,
+          "cleared": -1,
+          "tied": 708,
+          "deferred": 232,
+          "lesser": 31,
+          "convicted": 755,
+          "other": 22,
+          "ptiopen": 10,
+          "pending": 49
+        },
+        "medDismissed": 2.7,
+        "medPti": 17
+      },
+      "pg1mid": {
+        "total": 1806,
+        "dis": 656,
+        "o": {
+          "dismissed": 479,
+          "pti": 177,
+          "cleared": -1,
+          "tied": 499,
+          "deferred": 195,
+          "lesser": 211,
+          "convicted": 189,
+          "other": 16,
+          "ptiopen": 11,
+          "pending": 26
+        },
+        "medDismissed": 2.7,
+        "medPti": 17.1
+      },
+      "theftlow": {
+        "total": 2379,
+        "dis": 1621,
+        "o": {
+          "dismissed": 1413,
+          "pti": 208,
+          "cleared": 0,
+          "tied": 63,
+          "deferred": 54,
+          "lesser": -1,
+          "convicted": 465,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 172
+        },
+        "medDismissed": 7.2,
+        "medPti": 6.6
+      },
+      "theftmid": {
+        "total": 695,
+        "dis": 449,
+        "o": {
+          "dismissed": 403,
+          "pti": 46,
+          "cleared": 0,
+          "tied": 31,
+          "deferred": 17,
+          "lesser": -1,
+          "convicted": 144,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 49
+        },
+        "medDismissed": 7.5,
+        "medPti": 10.7
+      },
+      "theftfel": {
+        "total": 1045,
+        "dis": 280,
+        "o": {
+          "dismissed": 240,
+          "pti": 40,
+          "cleared": -1,
+          "tied": 208,
+          "deferred": 173,
+          "lesser": 49,
+          "convicted": 286,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 35
+        },
+        "medDismissed": 8.1,
+        "medPti": 15
+      },
+      "carry": {
+        "total": 4238,
+        "dis": 2847,
+        "o": {
+          "dismissed": 2513,
+          "pti": 334,
+          "cleared": -1,
+          "tied": 702,
+          "deferred": 107,
+          "lesser": 47,
+          "convicted": 438,
+          "other": 11,
+          "ptiopen": -1,
+          "pending": 79
+        },
+        "medDismissed": 4.9,
+        "medPti": 8.1
+      },
+      "felongun": {
+        "total": 1829,
+        "dis": 400,
+        "o": {
+          "dismissed": 399,
+          "pti": -1,
+          "cleared": 11,
+          "tied": 452,
+          "deferred": 235,
+          "lesser": 138,
+          "convicted": 555,
+          "other": 15,
+          "ptiopen": 0,
+          "pending": 23
+        },
+        "medDismissed": 6.7,
+        "medPti": null
+      },
+      "trespass": {
+        "total": 3009,
+        "dis": 2190,
+        "o": {
+          "dismissed": 2092,
+          "pti": 98,
+          "cleared": 0,
+          "tied": 84,
+          "deferred": 10,
+          "lesser": 0,
+          "convicted": 562,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 159
+        },
+        "medDismissed": 5.5,
+        "medPti": 7.8
+      },
+      "evadefoot": {
+        "total": 1731,
+        "dis": 937,
+        "o": {
+          "dismissed": 879,
+          "pti": 58,
+          "cleared": 0,
+          "tied": 286,
+          "deferred": 19,
+          "lesser": 0,
+          "convicted": 401,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 85
+        },
+        "medDismissed": 6.3,
+        "medPti": 8.1
+      },
+      "evadeveh": {
+        "total": 2012,
+        "dis": 364,
+        "o": {
+          "dismissed": 283,
+          "pti": 81,
+          "cleared": -1,
+          "tied": 558,
+          "deferred": 434,
+          "lesser": 210,
+          "convicted": 384,
+          "other": 32,
+          "ptiopen": 0,
+          "pending": 28
+        },
+        "medDismissed": 4.9,
+        "medPti": 12.6
+      },
+      "uumv": {
+        "total": 1478,
+        "dis": 370,
+        "o": {
+          "dismissed": 344,
+          "pti": 26,
+          "cleared": 0,
+          "tied": 466,
+          "deferred": 90,
+          "lesser": 43,
+          "convicted": 484,
+          "other": 13,
+          "ptiopen": -1,
+          "pending": 11
+        },
+        "medDismissed": 3.5,
+        "medPti": 10.9
+      },
+      "burghab": {
+        "total": 817,
+        "dis": 269,
+        "o": {
+          "dismissed": 257,
+          "pti": 12,
+          "cleared": 12,
+          "tied": 138,
+          "deferred": 93,
+          "lesser": 143,
+          "convicted": 130,
+          "other": 19,
+          "ptiopen": -1,
+          "pending": 12
+        },
+        "medDismissed": 6.6,
+        "medPti": 12.6
+      },
+      "aggrob": {
+        "total": 1442,
+        "dis": 215,
+        "o": {
+          "dismissed": 215,
+          "pti": 0,
+          "cleared": 19,
+          "tied": 320,
+          "deferred": 220,
+          "lesser": 194,
+          "convicted": 408,
+          "other": 41,
+          "ptiopen": 0,
+          "pending": 25
+        },
+        "medDismissed": 9.2,
+        "medPti": null
+      },
+      "sexassault": {
+        "total": 133,
+        "dis": 45,
+        "o": {
+          "dismissed": 45,
+          "pti": 0,
+          "cleared": 17,
+          "tied": 24,
+          "deferred": 17,
+          "lesser": -1,
+          "convicted": 13,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 10
+        },
+        "medDismissed": 12.1,
+        "medPti": null
+      },
+      "aggsex": {
+        "total": 89,
+        "dis": 22,
+        "o": {
+          "dismissed": 22,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 34,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": 17,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 17.9,
+        "medPti": null
+      },
+      "childsex": {
+        "total": 126,
+        "dis": 20,
+        "o": {
+          "dismissed": 20,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 26,
+          "deferred": 33,
+          "lesser": -1,
+          "convicted": 26,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 13
+        },
+        "medDismissed": 13.8,
+        "medPti": null
+      },
+      "aggchild": {
+        "total": 180,
+        "dis": 10,
+        "o": {
+          "dismissed": 10,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 30,
+          "deferred": 23,
+          "lesser": 13,
+          "convicted": 67,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 28
+        },
+        "medDismissed": 24,
+        "medPti": null
+      },
+      "superagg": {
+        "total": 26,
+        "dis": -1,
+        "o": {
+          "dismissed": -1,
+          "pti": 0,
+          "cleared": 0,
+          "tied": -1,
+          "deferred": 0,
+          "lesser": -1,
+          "convicted": -1,
+          "other": 0,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": null,
+        "medPti": null
+      },
+      "contsex": {
+        "total": 158,
+        "dis": 22,
+        "o": {
+          "dismissed": 22,
+          "pti": 0,
+          "cleared": 0,
+          "tied": 11,
+          "deferred": 11,
+          "lesser": 49,
+          "convicted": 34,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 29
+        },
+        "medDismissed": 21.9,
+        "medPti": null
+      },
+      "indcontact": {
+        "total": 234,
+        "dis": 40,
+        "o": {
+          "dismissed": 40,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 40,
+          "deferred": 54,
+          "lesser": -1,
+          "convicted": 45,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 41
+        },
+        "medDismissed": 20.5,
+        "medPti": null
+      },
+      "indexpose": {
+        "total": 46,
+        "dis": 10,
+        "o": {
+          "dismissed": 10,
+          "pti": 0,
+          "cleared": -1,
+          "tied": 11,
+          "deferred": -1,
+          "lesser": -1,
+          "convicted": -1,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 11.6,
+        "medPti": null
+      },
+      "childinj": {
+        "total": 527,
+        "dis": 199,
+        "o": {
+          "dismissed": 165,
+          "pti": 34,
+          "cleared": 23,
+          "tied": 116,
+          "deferred": 81,
+          "lesser": 62,
+          "convicted": 36,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 8.4,
+        "medPti": 16.2
+      },
+      "endanger": {
+        "total": 245,
+        "dis": 113,
+        "o": {
+          "dismissed": 93,
+          "pti": 20,
+          "cleared": -1,
+          "tied": 62,
+          "deferred": 36,
+          "lesser": -1,
+          "convicted": 20,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medDismissed": 6,
+        "medPti": 12.2
+      }
+    }
+  }
+}

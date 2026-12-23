@@ -1,0 +1,619 @@
+{
+  "asOf": "December 12, 2026",
+  "years": [
+    "2025",
+    "2024",
+    "2023",
+    "2022"
+  ],
+  "byYear": {
+    "y2025": {
+      "all": {
+        "total": 12383,
+        "resolved": 9392,
+        "outcomes": {
+          "convicted": 5422,
+          "dismissed": 2533,
+          "pti": 686,
+          "lesser": 358,
+          "deferred": 317,
+          "othercase": 40,
+          "other": 36,
+          "ptiopen": 1739,
+          "pending": 1252
+        },
+        "medianMonths": 5.4,
+        "timed": 9155,
+        "bins": [
+          1852,
+          3399,
+          1940,
+          656,
+          917,
+          391
+        ]
+      },
+      "first": {
+        "total": 7125,
+        "resolved": 5140,
+        "outcomes": {
+          "convicted": 2538,
+          "dismissed": 1817,
+          "pti": 526,
+          "lesser": -1,
+          "deferred": 238,
+          "othercase": 0,
+          "other": 20,
+          "ptiopen": 1297,
+          "pending": 688
+        },
+        "medianMonths": 5.6,
+        "timed": 5026,
+        "bins": [
+          929,
+          1810,
+          990,
+          358,
+          643,
+          296
+        ]
+      },
+      "firsthigh": {
+        "total": 2379,
+        "resolved": 1576,
+        "outcomes": {
+          "convicted": 1102,
+          "dismissed": 250,
+          "pti": 155,
+          "lesser": 0,
+          "deferred": 67,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": 433,
+          "pending": 370
+        },
+        "medianMonths": 5.7,
+        "timed": 1533,
+        "bins": [
+          293,
+          526,
+          345,
+          96,
+          186,
+          87
+        ]
+      },
+      "second": {
+        "total": 1638,
+        "resolved": 1496,
+        "outcomes": {
+          "convicted": 1161,
+          "dismissed": 320,
+          "pti": -1,
+          "lesser": -1,
+          "deferred": -1,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 137
+        },
+        "medianMonths": 4.8,
+        "timed": 1446,
+        "bins": [
+          348,
+          636,
+          346,
+          77,
+          36,
+          -1
+        ]
+      },
+      "third": {
+        "total": 967,
+        "resolved": 916,
+        "outcomes": {
+          "convicted": 538,
+          "dismissed": 110,
+          "pti": 0,
+          "lesser": 227,
+          "deferred": -1,
+          "othercase": 34,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 49
+        },
+        "medianMonths": 5.2,
+        "timed": 900,
+        "bins": [
+          210,
+          325,
+          217,
+          105,
+          39,
+          -1
+        ]
+      },
+      "child": {
+        "total": 274,
+        "resolved": 264,
+        "outcomes": {
+          "convicted": 83,
+          "dismissed": 36,
+          "pti": -1,
+          "lesser": 127,
+          "deferred": -1,
+          "othercase": -1,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": -1
+        },
+        "medianMonths": 4.6,
+        "timed": 250,
+        "bins": [
+          72,
+          102,
+          42,
+          20,
+          13,
+          -1
+        ]
+      }
+    },
+    "y2024": {
+      "all": {
+        "total": 12598,
+        "resolved": 11783,
+        "outcomes": {
+          "convicted": 6107,
+          "dismissed": 2915,
+          "pti": 2053,
+          "lesser": 354,
+          "deferred": 241,
+          "othercase": 50,
+          "other": 63,
+          "ptiopen": 62,
+          "pending": 753
+        },
+        "medianMonths": 7.6,
+        "timed": 11105,
+        "bins": [
+          1425,
+          2741,
+          2184,
+          1230,
+          1771,
+          1754
+        ]
+      },
+      "first": {
+        "total": 7004,
+        "resolved": 6582,
+        "outcomes": {
+          "convicted": 2848,
+          "dismissed": 2014,
+          "pti": 1499,
+          "lesser": -1,
+          "deferred": 198,
+          "othercase": 0,
+          "other": 21,
+          "ptiopen": 45,
+          "pending": 377
+        },
+        "medianMonths": 8.9,
+        "timed": 6335,
+        "bins": [
+          695,
+          1387,
+          1116,
+          706,
+          1172,
+          1259
+        ]
+      },
+      "firsthigh": {
+        "total": 2554,
+        "resolved": 2305,
+        "outcomes": {
+          "convicted": 1313,
+          "dismissed": 419,
+          "pti": 529,
+          "lesser": -1,
+          "deferred": 35,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": 17,
+          "pending": 232
+        },
+        "medianMonths": 8.6,
+        "timed": 2192,
+        "bins": [
+          247,
+          491,
+          398,
+          213,
+          431,
+          412
+        ]
+      },
+      "second": {
+        "total": 1715,
+        "resolved": 1594,
+        "outcomes": {
+          "convicted": 1250,
+          "dismissed": 312,
+          "pti": 22,
+          "lesser": -1,
+          "deferred": -1,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 121
+        },
+        "medianMonths": 5.6,
+        "timed": 1371,
+        "bins": [
+          284,
+          469,
+          361,
+          143,
+          72,
+          42
+        ]
+      },
+      "third": {
+        "total": 1003,
+        "resolved": 987,
+        "outcomes": {
+          "convicted": 587,
+          "dismissed": 126,
+          "pti": -1,
+          "lesser": 219,
+          "deferred": 0,
+          "othercase": 37,
+          "other": 17,
+          "ptiopen": 0,
+          "pending": 16
+        },
+        "medianMonths": 6.2,
+        "timed": 925,
+        "bins": [
+          139,
+          300,
+          249,
+          131,
+          75,
+          31
+        ]
+      },
+      "child": {
+        "total": 322,
+        "resolved": 315,
+        "outcomes": {
+          "convicted": 109,
+          "dismissed": 44,
+          "pti": -1,
+          "lesser": 126,
+          "deferred": -1,
+          "othercase": 13,
+          "other": 16,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medianMonths": 5.5,
+        "timed": 282,
+        "bins": [
+          60,
+          94,
+          60,
+          37,
+          21,
+          10
+        ]
+      }
+    },
+    "y2023": {
+      "all": {
+        "total": 11932,
+        "resolved": 11246,
+        "outcomes": {
+          "convicted": 5699,
+          "dismissed": 3713,
+          "pti": 1359,
+          "lesser": 253,
+          "deferred": 102,
+          "othercase": 34,
+          "other": 86,
+          "ptiopen": 20,
+          "pending": 666
+        },
+        "medianMonths": 8.9,
+        "timed": 10578,
+        "bins": [
+          1112,
+          2017,
+          2185,
+          1396,
+          2354,
+          1514
+        ]
+      },
+      "first": {
+        "total": 6464,
+        "resolved": 6149,
+        "outcomes": {
+          "convicted": 2510,
+          "dismissed": 2574,
+          "pti": 970,
+          "lesser": -1,
+          "deferred": 76,
+          "othercase": 0,
+          "other": 17,
+          "ptiopen": 12,
+          "pending": 303
+        },
+        "medianMonths": 10.4,
+        "timed": 5942,
+        "bins": [
+          556,
+          978,
+          1109,
+          767,
+          1567,
+          965
+        ]
+      },
+      "firsthigh": {
+        "total": 2438,
+        "resolved": 2183,
+        "outcomes": {
+          "convicted": 1128,
+          "dismissed": 677,
+          "pti": 354,
+          "lesser": 0,
+          "deferred": 23,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 247
+        },
+        "medianMonths": 10.9,
+        "timed": 2109,
+        "bins": [
+          198,
+          324,
+          370,
+          279,
+          544,
+          394
+        ]
+      },
+      "second": {
+        "total": 1734,
+        "resolved": 1637,
+        "outcomes": {
+          "convicted": 1272,
+          "dismissed": 323,
+          "pti": 30,
+          "lesser": -1,
+          "deferred": -1,
+          "othercase": 0,
+          "other": 10,
+          "ptiopen": 0,
+          "pending": 97
+        },
+        "medianMonths": 6.3,
+        "timed": 1419,
+        "bins": [
+          234,
+          415,
+          423,
+          166,
+          99,
+          82
+        ]
+      },
+      "third": {
+        "total": 1027,
+        "resolved": 1009,
+        "outcomes": {
+          "convicted": 672,
+          "dismissed": 103,
+          "pti": 0,
+          "lesser": 164,
+          "deferred": -1,
+          "othercase": 29,
+          "other": 40,
+          "ptiopen": 0,
+          "pending": 18
+        },
+        "medianMonths": 7.3,
+        "timed": 894,
+        "bins": [
+          97,
+          243,
+          224,
+          150,
+          118,
+          62
+        ]
+      },
+      "child": {
+        "total": 269,
+        "resolved": 268,
+        "outcomes": {
+          "convicted": 117,
+          "dismissed": 36,
+          "pti": -1,
+          "lesser": 86,
+          "deferred": -1,
+          "othercase": -1,
+          "other": 18,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medianMonths": 7.2,
+        "timed": 214,
+        "bins": [
+          27,
+          57,
+          59,
+          34,
+          26,
+          11
+        ]
+      }
+    },
+    "y2022": {
+      "all": {
+        "total": 12029,
+        "resolved": 11449,
+        "outcomes": {
+          "convicted": 5659,
+          "dismissed": 4174,
+          "pti": 1148,
+          "lesser": 273,
+          "deferred": 47,
+          "othercase": 42,
+          "other": 106,
+          "ptiopen": 20,
+          "pending": 560
+        },
+        "medianMonths": 11.5,
+        "timed": 10809,
+        "bins": [
+          716,
+          1275,
+          2013,
+          1706,
+          2835,
+          2264
+        ]
+      },
+      "first": {
+        "total": 6555,
+        "resolved": 6239,
+        "outcomes": {
+          "convicted": 2540,
+          "dismissed": 2858,
+          "pti": 792,
+          "lesser": -1,
+          "deferred": 36,
+          "othercase": 0,
+          "other": 11,
+          "ptiopen": 11,
+          "pending": 305
+        },
+        "medianMonths": 12.6,
+        "timed": 6076,
+        "bins": [
+          376,
+          619,
+          989,
+          887,
+          1756,
+          1449
+        ]
+      },
+      "firsthigh": {
+        "total": 2427,
+        "resolved": 2246,
+        "outcomes": {
+          "convicted": 1083,
+          "dismissed": 819,
+          "pti": 332,
+          "lesser": -1,
+          "deferred": -1,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": -1,
+          "pending": 172
+        },
+        "medianMonths": 13.6,
+        "timed": 2178,
+        "bins": [
+          100,
+          195,
+          317,
+          310,
+          679,
+          577
+        ]
+      },
+      "second": {
+        "total": 1756,
+        "resolved": 1693,
+        "outcomes": {
+          "convicted": 1310,
+          "dismissed": 351,
+          "pti": 19,
+          "lesser": -1,
+          "deferred": -1,
+          "othercase": 0,
+          "other": -1,
+          "ptiopen": 0,
+          "pending": 63
+        },
+        "medianMonths": 8.3,
+        "timed": 1486,
+        "bins": [
+          149,
+          262,
+          428,
+          306,
+          211,
+          130
+        ]
+      },
+      "third": {
+        "total": 972,
+        "resolved": 956,
+        "outcomes": {
+          "convicted": 607,
+          "dismissed": 100,
+          "pti": 0,
+          "lesser": 169,
+          "deferred": 0,
+          "othercase": 31,
+          "other": 49,
+          "ptiopen": 0,
+          "pending": 16
+        },
+        "medianMonths": 8.6,
+        "timed": 822,
+        "bins": [
+          65,
+          158,
+          218,
+          158,
+          146,
+          77
+        ]
+      },
+      "child": {
+        "total": 319,
+        "resolved": 315,
+        "outcomes": {
+          "convicted": 119,
+          "dismissed": 46,
+          "pti": -1,
+          "lesser": 97,
+          "deferred": -1,
+          "othercase": 11,
+          "other": 34,
+          "ptiopen": 0,
+          "pending": -1
+        },
+        "medianMonths": 8.6,
+        "timed": 247,
+        "bins": [
+          26,
+          41,
+          61,
+          45,
+          43,
+          31
+        ]
+      }
+    }
+  }
+}

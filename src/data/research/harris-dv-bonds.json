@@ -1,0 +1,2205 @@
+{
+  "asOf": "December 12, 2026",
+  "years": [
+    "2025",
+    "2024",
+    "2023",
+    "2022"
+  ],
+  "charges": [
+    {
+      "key": "afv_misd",
+      "label": "Assault — Family Member",
+      "shortLabel": "Misd. AFV",
+      "level": "Class A Misdemeanor",
+      "statute": "Tex. Penal Code § 22.01(a)(1)",
+      "isFelony": false
+    },
+    {
+      "key": "strangle",
+      "label": "Impeding Breath / Strangulation",
+      "shortLabel": "Impeding Breath",
+      "level": "3rd-Degree Felony",
+      "statute": "Tex. Penal Code § 22.01(b)(2)(B)",
+      "isFelony": true
+    },
+    {
+      "key": "fv_prior",
+      "label": "Family Assault w/ Prior Conviction",
+      "shortLabel": "Prior Conviction",
+      "level": "3rd-Degree Felony",
+      "statute": "Tex. Penal Code § 22.01(b)(2)(A)",
+      "isFelony": true
+    },
+    {
+      "key": "continuous",
+      "label": "Continuous Violence Against the Family",
+      "shortLabel": "Continuous FV",
+      "level": "3rd-Degree Felony",
+      "statute": "Tex. Penal Code § 25.11",
+      "isFelony": true
+    },
+    {
+      "key": "agg_fv",
+      "label": "Aggravated Assault — Family Member",
+      "shortLabel": "Agg. Assault FV",
+      "level": "1st / 2nd-Degree Felony",
+      "statute": "Tex. Penal Code § 22.02",
+      "isFelony": true
+    }
+  ],
+  "byYear": {
+    "y2025": {
+      "afv_misd": {
+        "total": 5494,
+        "priced": 5007,
+        "denied": -1,
+        "deniedPct": 0.1,
+        "unsecuredPct": 1.4,
+        "median": 2500,
+        "mean": 3394,
+        "p25": 1000,
+        "p75": 5000,
+        "mostCommonLabel": "$5k",
+        "mostCommonPct": 20.3,
+        "skyline": [
+          {
+            "id": "le500",
+            "label": "$100–$500",
+            "count": 721,
+            "pct": 14.4,
+            "isDenied": false
+          },
+          {
+            "id": "1k",
+            "label": "$1k",
+            "count": 925,
+            "pct": 18.4,
+            "isDenied": false
+          },
+          {
+            "id": "1_5k",
+            "label": "$1.5k",
+            "count": 331,
+            "pct": 6.6,
+            "isDenied": false
+          },
+          {
+            "id": "2k",
+            "label": "$2k",
+            "count": 360,
+            "pct": 7.2,
+            "isDenied": false
+          },
+          {
+            "id": "2_5k",
+            "label": "$2.5k",
+            "count": 644,
+            "pct": 12.8,
+            "isDenied": false
+          },
+          {
+            "id": "3k",
+            "label": "$3k",
+            "count": 572,
+            "pct": 11.4,
+            "isDenied": false
+          },
+          {
+            "id": "5k",
+            "label": "$5k",
+            "count": 1016,
+            "pct": 20.3,
+            "isDenied": false
+          },
+          {
+            "id": "7_5k",
+            "label": "$7.5k+",
+            "count": 438,
+            "pct": 8.7,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": -1,
+            "pct": 0,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($1,000 or less)",
+            "pct": 33
+          },
+          {
+            "label": "Middle Tier ($1,500 – $3,000)",
+            "pct": 38
+          },
+          {
+            "label": "Upper Tier ($5,000+)",
+            "pct": 29
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 0
+          }
+        ]
+      },
+      "strangle": {
+        "total": 2159,
+        "priced": 1829,
+        "denied": 172,
+        "deniedPct": 8,
+        "unsecuredPct": 1.2,
+        "median": 20000,
+        "mean": 30357,
+        "p25": 10000,
+        "p75": 35000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 14.9,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 188,
+            "pct": 9.4,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 298,
+            "pct": 14.9,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 237,
+            "pct": 11.8,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 255,
+            "pct": 12.7,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 163,
+            "pct": 8.1,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 193,
+            "pct": 9.6,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 136,
+            "pct": 6.8,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 194,
+            "pct": 9.7,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 71,
+            "pct": 3.5,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 94,
+            "pct": 4.7,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 172,
+            "pct": 8.6,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 36
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 30
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 25
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 9
+          }
+        ]
+      },
+      "fv_prior": {
+        "total": 1464,
+        "priced": 1210,
+        "denied": 131,
+        "deniedPct": 8.9,
+        "unsecuredPct": 1,
+        "median": 25000,
+        "mean": 33748,
+        "p25": 15000,
+        "p75": 45000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 12.7,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 123,
+            "pct": 9.2,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 170,
+            "pct": 12.7,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 120,
+            "pct": 8.9,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 146,
+            "pct": 10.9,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 105,
+            "pct": 7.8,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 116,
+            "pct": 8.7,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 125,
+            "pct": 9.3,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 153,
+            "pct": 11.4,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 84,
+            "pct": 6.3,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 68,
+            "pct": 5.1,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 131,
+            "pct": 9.8,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 31
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 27
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 32
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 10
+          }
+        ]
+      },
+      "continuous": {
+        "total": 528,
+        "priced": 423,
+        "denied": 41,
+        "deniedPct": 7.8,
+        "unsecuredPct": 0.4,
+        "median": 20000,
+        "mean": 29007,
+        "p25": 10000,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 17.5,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 46,
+            "pct": 9.9,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 81,
+            "pct": 17.5,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 45,
+            "pct": 9.7,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 61,
+            "pct": 13.1,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 35,
+            "pct": 7.5,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 51,
+            "pct": 11,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 29,
+            "pct": 6.3,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 44,
+            "pct": 9.5,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 16,
+            "pct": 3.4,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 15,
+            "pct": 3.2,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 41,
+            "pct": 8.8,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 37
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 32
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 22
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 9
+          }
+        ]
+      },
+      "agg_fv": {
+        "total": 1995,
+        "priced": 1707,
+        "denied": 145,
+        "deniedPct": 7.3,
+        "unsecuredPct": 0.4,
+        "median": 30000,
+        "mean": 40466,
+        "p25": 15000,
+        "p75": 50000,
+        "mostCommonLabel": "$50k",
+        "mostCommonPct": 14.3,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 136,
+            "pct": 7.3,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 206,
+            "pct": 11.1,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 137,
+            "pct": 7.4,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 188,
+            "pct": 10.2,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 141,
+            "pct": 7.6,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 204,
+            "pct": 11,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 170,
+            "pct": 9.2,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 264,
+            "pct": 14.3,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 125,
+            "pct": 6.7,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 136,
+            "pct": 7.3,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 145,
+            "pct": 7.8,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 26
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 29
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 38
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 8
+          }
+        ]
+      }
+    },
+    "y2024": {
+      "afv_misd": {
+        "total": 6145,
+        "priced": 5617,
+        "denied": -1,
+        "deniedPct": 0.1,
+        "unsecuredPct": 1.7,
+        "median": 2000,
+        "mean": 3008,
+        "p25": 1000,
+        "p75": 3000,
+        "mostCommonLabel": "$100–$500",
+        "mostCommonPct": 21.7,
+        "skyline": [
+          {
+            "id": "le500",
+            "label": "$100–$500",
+            "count": 1221,
+            "pct": 21.7,
+            "isDenied": false
+          },
+          {
+            "id": "1k",
+            "label": "$1k",
+            "count": 1078,
+            "pct": 19.2,
+            "isDenied": false
+          },
+          {
+            "id": "1_5k",
+            "label": "$1.5k",
+            "count": 444,
+            "pct": 7.9,
+            "isDenied": false
+          },
+          {
+            "id": "2k",
+            "label": "$2k",
+            "count": 333,
+            "pct": 5.9,
+            "isDenied": false
+          },
+          {
+            "id": "2_5k",
+            "label": "$2.5k",
+            "count": 688,
+            "pct": 12.2,
+            "isDenied": false
+          },
+          {
+            "id": "3k",
+            "label": "$3k",
+            "count": 583,
+            "pct": 10.4,
+            "isDenied": false
+          },
+          {
+            "id": "5k",
+            "label": "$5k",
+            "count": 891,
+            "pct": 15.8,
+            "isDenied": false
+          },
+          {
+            "id": "7_5k",
+            "label": "$7.5k+",
+            "count": 379,
+            "pct": 6.7,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": -1,
+            "pct": 0,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($1,000 or less)",
+            "pct": 41
+          },
+          {
+            "label": "Middle Tier ($1,500 – $3,000)",
+            "pct": 36
+          },
+          {
+            "label": "Upper Tier ($5,000+)",
+            "pct": 23
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 0
+          }
+        ]
+      },
+      "strangle": {
+        "total": 2249,
+        "priced": 1938,
+        "denied": 176,
+        "deniedPct": 7.8,
+        "unsecuredPct": 0.9,
+        "median": 20000,
+        "mean": 28060,
+        "p25": 10000,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 17.4,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 266,
+            "pct": 12.6,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 368,
+            "pct": 17.4,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 238,
+            "pct": 11.3,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 255,
+            "pct": 12.1,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 167,
+            "pct": 7.9,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 175,
+            "pct": 8.3,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 161,
+            "pct": 7.6,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 168,
+            "pct": 7.9,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 66,
+            "pct": 3.1,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 74,
+            "pct": 3.5,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 176,
+            "pct": 8.3,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 41
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 28
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 22
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 8
+          }
+        ]
+      },
+      "fv_prior": {
+        "total": 1632,
+        "priced": 1378,
+        "denied": 116,
+        "deniedPct": 7.1,
+        "unsecuredPct": 0.3,
+        "median": 20000,
+        "mean": 31768,
+        "p25": 10000,
+        "p75": 40000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 14.6,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 187,
+            "pct": 12.5,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 218,
+            "pct": 14.6,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 158,
+            "pct": 10.6,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 157,
+            "pct": 10.5,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 117,
+            "pct": 7.8,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 110,
+            "pct": 7.4,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 120,
+            "pct": 8,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 177,
+            "pct": 11.8,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 66,
+            "pct": 4.4,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 68,
+            "pct": 4.6,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 116,
+            "pct": 7.8,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 38
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 26
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 29
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 8
+          }
+        ]
+      },
+      "continuous": {
+        "total": 581,
+        "priced": 497,
+        "denied": 47,
+        "deniedPct": 8.1,
+        "unsecuredPct": 0.5,
+        "median": 20000,
+        "mean": 24937,
+        "p25": 10000,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 18.6,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 77,
+            "pct": 14.2,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 101,
+            "pct": 18.6,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 58,
+            "pct": 10.7,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 62,
+            "pct": 11.4,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 51,
+            "pct": 9.4,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 48,
+            "pct": 8.8,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 34,
+            "pct": 6.3,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 46,
+            "pct": 8.5,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 10,
+            "pct": 1.8,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 10,
+            "pct": 1.8,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 47,
+            "pct": 8.6,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 44
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 30
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 18
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 9
+          }
+        ]
+      },
+      "agg_fv": {
+        "total": 2503,
+        "priced": 2185,
+        "denied": 172,
+        "deniedPct": 6.9,
+        "unsecuredPct": 0.4,
+        "median": 25000,
+        "mean": 33679,
+        "p25": 10000,
+        "p75": 40000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 14.3,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 276,
+            "pct": 11.7,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 337,
+            "pct": 14.3,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 184,
+            "pct": 7.8,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 274,
+            "pct": 11.6,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 165,
+            "pct": 7,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 202,
+            "pct": 8.6,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 221,
+            "pct": 9.4,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 265,
+            "pct": 11.2,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 128,
+            "pct": 5.4,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 133,
+            "pct": 5.6,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 172,
+            "pct": 7.3,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 34
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 27
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 32
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 7
+          }
+        ]
+      }
+    },
+    "y2023": {
+      "afv_misd": {
+        "total": 6238,
+        "priced": 5725,
+        "denied": 11,
+        "deniedPct": 0.2,
+        "unsecuredPct": 1.4,
+        "median": 2000,
+        "mean": 2777,
+        "p25": 1000,
+        "p75": 3000,
+        "mostCommonLabel": "$100–$500",
+        "mostCommonPct": 20.5,
+        "skyline": [
+          {
+            "id": "le500",
+            "label": "$100–$500",
+            "count": 1175,
+            "pct": 20.5,
+            "isDenied": false
+          },
+          {
+            "id": "1k",
+            "label": "$1k",
+            "count": 994,
+            "pct": 17.3,
+            "isDenied": false
+          },
+          {
+            "id": "1_5k",
+            "label": "$1.5k",
+            "count": 509,
+            "pct": 8.9,
+            "isDenied": false
+          },
+          {
+            "id": "2k",
+            "label": "$2k",
+            "count": 312,
+            "pct": 5.4,
+            "isDenied": false
+          },
+          {
+            "id": "2_5k",
+            "label": "$2.5k",
+            "count": 924,
+            "pct": 16.1,
+            "isDenied": false
+          },
+          {
+            "id": "3k",
+            "label": "$3k",
+            "count": 579,
+            "pct": 10.1,
+            "isDenied": false
+          },
+          {
+            "id": "5k",
+            "label": "$5k",
+            "count": 919,
+            "pct": 16,
+            "isDenied": false
+          },
+          {
+            "id": "7_5k",
+            "label": "$7.5k+",
+            "count": 313,
+            "pct": 5.5,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 11,
+            "pct": 0.2,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($1,000 or less)",
+            "pct": 38
+          },
+          {
+            "label": "Middle Tier ($1,500 – $3,000)",
+            "pct": 41
+          },
+          {
+            "label": "Upper Tier ($5,000+)",
+            "pct": 22
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 0
+          }
+        ]
+      },
+      "strangle": {
+        "total": 2020,
+        "priced": 1714,
+        "denied": 194,
+        "deniedPct": 9.6,
+        "unsecuredPct": 0.8,
+        "median": 15000,
+        "mean": 22422,
+        "p25": 7500,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 19.9,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 362,
+            "pct": 19,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 380,
+            "pct": 19.9,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 214,
+            "pct": 11.2,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 203,
+            "pct": 10.6,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 113,
+            "pct": 5.9,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 140,
+            "pct": 7.3,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 107,
+            "pct": 5.6,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 123,
+            "pct": 6.4,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 37,
+            "pct": 1.9,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 35,
+            "pct": 1.8,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 194,
+            "pct": 10.2,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 50
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 24
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 16
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 10
+          }
+        ]
+      },
+      "fv_prior": {
+        "total": 1624,
+        "priced": 1329,
+        "denied": 182,
+        "deniedPct": 11.2,
+        "unsecuredPct": 0.5,
+        "median": 20000,
+        "mean": 27426,
+        "p25": 10000,
+        "p75": 35000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 16.4,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 228,
+            "pct": 15.1,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 248,
+            "pct": 16.4,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 156,
+            "pct": 10.3,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 100,
+            "pct": 6.6,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 109,
+            "pct": 7.2,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 128,
+            "pct": 8.5,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 102,
+            "pct": 6.8,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 139,
+            "pct": 9.2,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 71,
+            "pct": 4.7,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 48,
+            "pct": 3.2,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 182,
+            "pct": 12,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 42
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 22
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 24
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 12
+          }
+        ]
+      },
+      "continuous": {
+        "total": 608,
+        "priced": 508,
+        "denied": 58,
+        "deniedPct": 9.5,
+        "unsecuredPct": 0.3,
+        "median": 15000,
+        "mean": 25260,
+        "p25": 10000,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 20.5,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 91,
+            "pct": 16.1,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 116,
+            "pct": 20.5,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 57,
+            "pct": 10.1,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 40,
+            "pct": 7.1,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 41,
+            "pct": 7.2,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 43,
+            "pct": 7.6,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 37,
+            "pct": 6.5,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 47,
+            "pct": 8.3,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 25,
+            "pct": 4.4,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 11,
+            "pct": 1.9,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 58,
+            "pct": 10.2,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 47
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 22
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 21
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 10
+          }
+        ]
+      },
+      "agg_fv": {
+        "total": 2737,
+        "priced": 2349,
+        "denied": 237,
+        "deniedPct": 8.7,
+        "unsecuredPct": 0.3,
+        "median": 20000,
+        "mean": 33096,
+        "p25": 10000,
+        "p75": 40000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 12.2,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 312,
+            "pct": 12.1,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 315,
+            "pct": 12.2,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 238,
+            "pct": 9.2,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 313,
+            "pct": 12.1,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 174,
+            "pct": 6.7,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 253,
+            "pct": 9.8,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 199,
+            "pct": 7.7,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 308,
+            "pct": 11.9,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 113,
+            "pct": 4.4,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 124,
+            "pct": 4.8,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 237,
+            "pct": 9.2,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 34
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 29
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 29
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 9
+          }
+        ]
+      }
+    },
+    "y2022": {
+      "afv_misd": {
+        "total": 5609,
+        "priced": 5184,
+        "denied": 14,
+        "deniedPct": 0.2,
+        "unsecuredPct": 1.7,
+        "median": 1500,
+        "mean": 2586,
+        "p25": 1000,
+        "p75": 3000,
+        "mostCommonLabel": "$1k",
+        "mostCommonPct": 22.7,
+        "skyline": [
+          {
+            "id": "le500",
+            "label": "$100–$500",
+            "count": 1112,
+            "pct": 21.4,
+            "isDenied": false
+          },
+          {
+            "id": "1k",
+            "label": "$1k",
+            "count": 1180,
+            "pct": 22.7,
+            "isDenied": false
+          },
+          {
+            "id": "1_5k",
+            "label": "$1.5k",
+            "count": 481,
+            "pct": 9.3,
+            "isDenied": false
+          },
+          {
+            "id": "2k",
+            "label": "$2k",
+            "count": 328,
+            "pct": 6.3,
+            "isDenied": false
+          },
+          {
+            "id": "2_5k",
+            "label": "$2.5k",
+            "count": 491,
+            "pct": 9.4,
+            "isDenied": false
+          },
+          {
+            "id": "3k",
+            "label": "$3k",
+            "count": 553,
+            "pct": 10.6,
+            "isDenied": false
+          },
+          {
+            "id": "5k",
+            "label": "$5k",
+            "count": 745,
+            "pct": 14.3,
+            "isDenied": false
+          },
+          {
+            "id": "7_5k",
+            "label": "$7.5k+",
+            "count": 294,
+            "pct": 5.7,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 14,
+            "pct": 0.3,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($1,000 or less)",
+            "pct": 44
+          },
+          {
+            "label": "Middle Tier ($1,500 – $3,000)",
+            "pct": 36
+          },
+          {
+            "label": "Upper Tier ($5,000+)",
+            "pct": 20
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 0
+          }
+        ]
+      },
+      "strangle": {
+        "total": 1820,
+        "priced": 1519,
+        "denied": 191,
+        "deniedPct": 10.5,
+        "unsecuredPct": 1.3,
+        "median": 15000,
+        "mean": 23911,
+        "p25": 10000,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 19.6,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 278,
+            "pct": 16.3,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 336,
+            "pct": 19.6,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 204,
+            "pct": 11.9,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 188,
+            "pct": 11,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 116,
+            "pct": 6.8,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 96,
+            "pct": 5.6,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 95,
+            "pct": 5.6,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 116,
+            "pct": 6.8,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 39,
+            "pct": 2.3,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 51,
+            "pct": 3,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 191,
+            "pct": 11.2,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 48
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 23
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 18
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 11
+          }
+        ]
+      },
+      "fv_prior": {
+        "total": 1559,
+        "priced": 1279,
+        "denied": 172,
+        "deniedPct": 11,
+        "unsecuredPct": 0.8,
+        "median": 20000,
+        "mean": 30013,
+        "p25": 10000,
+        "p75": 40000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 15.7,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 156,
+            "pct": 10.8,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 228,
+            "pct": 15.7,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 131,
+            "pct": 9,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 140,
+            "pct": 9.6,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 119,
+            "pct": 8.2,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 113,
+            "pct": 7.8,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 124,
+            "pct": 8.5,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 133,
+            "pct": 9.2,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 69,
+            "pct": 4.8,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 66,
+            "pct": 4.5,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 172,
+            "pct": 11.9,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 36
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 26
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 27
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 12
+          }
+        ]
+      },
+      "continuous": {
+        "total": 534,
+        "priced": 439,
+        "denied": 57,
+        "deniedPct": 10.7,
+        "unsecuredPct": 1.1,
+        "median": 20000,
+        "mean": 30728,
+        "p25": 10000,
+        "p75": 30000,
+        "mostCommonLabel": "$10k",
+        "mostCommonPct": 18.5,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 54,
+            "pct": 10.9,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 92,
+            "pct": 18.5,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 55,
+            "pct": 11.1,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 57,
+            "pct": 11.5,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 39,
+            "pct": 7.9,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 36,
+            "pct": 7.3,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 39,
+            "pct": 7.9,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 31,
+            "pct": 6.3,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 13,
+            "pct": 2.6,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 23,
+            "pct": 4.6,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 57,
+            "pct": 11.5,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 41
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 27
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 21
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 12
+          }
+        ]
+      },
+      "agg_fv": {
+        "total": 2655,
+        "priced": 2216,
+        "denied": 232,
+        "deniedPct": 8.7,
+        "unsecuredPct": 0.4,
+        "median": 25000,
+        "mean": 38101,
+        "p25": 15000,
+        "p75": 45000,
+        "mostCommonLabel": "$40k",
+        "mostCommonPct": 11.6,
+        "skyline": [
+          {
+            "id": "le5k",
+            "label": "≤$5k",
+            "count": 196,
+            "pct": 8,
+            "isDenied": false
+          },
+          {
+            "id": "10k",
+            "label": "$10k",
+            "count": 277,
+            "pct": 11.3,
+            "isDenied": false
+          },
+          {
+            "id": "15k",
+            "label": "$15k",
+            "count": 194,
+            "pct": 7.9,
+            "isDenied": false
+          },
+          {
+            "id": "20k",
+            "label": "$20k",
+            "count": 265,
+            "pct": 10.8,
+            "isDenied": false
+          },
+          {
+            "id": "25k",
+            "label": "$25k",
+            "count": 198,
+            "pct": 8.1,
+            "isDenied": false
+          },
+          {
+            "id": "30k",
+            "label": "$30k",
+            "count": 243,
+            "pct": 9.9,
+            "isDenied": false
+          },
+          {
+            "id": "40k",
+            "label": "$40k",
+            "count": 283,
+            "pct": 11.6,
+            "isDenied": false
+          },
+          {
+            "id": "50k",
+            "label": "$50k",
+            "count": 281,
+            "pct": 11.5,
+            "isDenied": false
+          },
+          {
+            "id": "75k",
+            "label": "$75k",
+            "count": 138,
+            "pct": 5.6,
+            "isDenied": false
+          },
+          {
+            "id": "100k",
+            "label": "$100k+",
+            "count": 141,
+            "pct": 5.8,
+            "isDenied": false
+          },
+          {
+            "id": "denied",
+            "label": "No Bond",
+            "count": 232,
+            "pct": 9.5,
+            "isDenied": true
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Lower Tier ($15k or less)",
+            "pct": 27
+          },
+          {
+            "label": "Middle Tier ($20k – $30k)",
+            "pct": 29
+          },
+          {
+            "label": "Upper Tier ($40k – $100k+)",
+            "pct": 35
+          },
+          {
+            "label": "Bond Denied",
+            "pct": 10
+          }
+        ]
+      }
+    }
+  }
+}

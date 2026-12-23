@@ -1,0 +1,280 @@
+{
+  "asOf": "December 13, 2026",
+  "groups": [
+    {
+      "id": "cca",
+      "title": "Won at the Court of Criminal Appeals",
+      "subtitle": "The highest criminal court in Texas ruled for the defendant in 2026.",
+      "cases": [
+        {
+          "name": "Cuevas v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=PD-0144-25&coa=coscca",
+          "meta": "PD-0144-25 (from 14-22-00561-CR) · Fort Bend County",
+          "offense": "Murder",
+          "issue": "Self-defense instruction on the presumption of reasonableness caused harm",
+          "resultLabel": "Result",
+          "result": "Court of appeals reversed; new trial (State's rehearing denied June 11)",
+          "note": "Decided Apr. 2"
+        },
+        {
+          "name": "Ex parte Martinez",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=WR-97,185-01&coa=coscca",
+          "meta": "WR-97,185-01 · Harris County",
+          "offense": "Capital murder, age 16 at offense",
+          "issue": "Automatic life without parole for a juvenile",
+          "resultLabel": "Result",
+          "result": "Sentence reformed to life with parole",
+          "note": "Decided Feb. 12"
+        },
+        {
+          "name": "Ex parte Jordan",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=WR-17,434-02&coa=coscca",
+          "meta": "WR-17,434-02 · Harris County",
+          "offense": "Capital murder",
+          "issue": "Jury could not give effect to mitigating evidence (Penry)",
+          "resultLabel": "Result",
+          "result": "Death sentence vacated; new punishment trial",
+          "note": "Decided Apr. 9"
+        },
+        {
+          "name": "Ex parte Alejandrez",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=WR-96,666-01&coa=coscca",
+          "meta": "WR-96,666-01 · Harris County",
+          "offense": "Aggravated robbery",
+          "issue": "Counsel gave wrong advice on who should assess punishment",
+          "resultLabel": "Result",
+          "result": "New punishment hearing",
+          "note": "Decided Sept. 3"
+        },
+        {
+          "name": "Ex parte Johnson",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=WR-96,233-01&coa=coscca",
+          "meta": "WR-96,233-01 · Harris County",
+          "offense": "Drug possession (guilty plea)",
+          "issue": "Plea made without knowing of a lab report showing too little substance",
+          "resultLabel": "Result",
+          "result": "Judgment set aside; returns to answer the charge",
+          "note": "Decided Sept. 17"
+        },
+        {
+          "name": "Ex parte Brown",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=WR-97,370-01&coa=coscca",
+          "meta": "WR-97,370-01 · Harris County",
+          "offense": "Murder",
+          "issue": "Ineffective assistance of trial counsel",
+          "resultLabel": "Result",
+          "result": "Judgment set aside; returns to answer the charge",
+          "note": "Decided Sept. 24"
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "title": "Earlier wins the high court left in place",
+      "subtitle": "The State asked the Court of Criminal Appeals to step in. In 2026 it declined or dismissed the request.",
+      "cases": [
+        {
+          "name": "State v. Stobaugh",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=01-23-00972-CR&coa=coa01",
+          "meta": "01-23-00972-CR; review refused Apr. 30 · Harris County",
+          "offense": "Indecency with a child (jury verdict)",
+          "issue": "",
+          "resultLabel": "Result",
+          "result": "Order granting a new trial (ineffective assistance), affirmed in 2025; mandate June 17",
+          "note": ""
+        },
+        {
+          "name": "Madas v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-23-00792-CR&coa=coa14",
+          "meta": "14-23-00792-CR; PD-0621-25 dismissed Dec. 3 · Navarro County",
+          "offense": "Possession of a controlled substance under 1 gram (guilty plea)",
+          "issue": "",
+          "resultLabel": "Result",
+          "result": "Consent to search pockets was not voluntary: conviction reversed, suppression ordered (2025, 2-1); the State may still ask the high court for rehearing",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "coa",
+      "title": "Won in the Houston courts of appeals",
+      "subtitle": "Decided in 2026 by the First or Fourteenth Court of Appeals, with no further review shown as pending.",
+      "cases": [
+        {
+          "name": "Dupree v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-23-00932-CR&coa=coa14",
+          "meta": "14-23-00932-CR · Galveston County",
+          "offense": "Indecency with a child",
+          "issue": "Jury charge lacked a unanimity instruction (egregious harm)",
+          "resultLabel": "Result",
+          "result": "New trial",
+          "note": ""
+        },
+        {
+          "name": "Thomas v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-24-00545-CR&coa=coa14",
+          "meta": "14-24-00545-CR · Harris County",
+          "offense": "Engaging in organized criminal activity",
+          "issue": "Insufficient evidence of continuity",
+          "resultLabel": "Result",
+          "result": "Reduced to aggravated robbery; new punishment (both petitions refused)",
+          "note": ""
+        },
+        {
+          "name": "State v. Momin",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-25-00020-CR&coa=coa14",
+          "meta": "14-25-00020-CR · Fort Bend County",
+          "offense": "DWI",
+          "issue": "Undisclosed investigation of DPS blood analyst (Brady)",
+          "resultLabel": "Result",
+          "result": "New trial order affirmed",
+          "note": "State's appeal"
+        },
+        {
+          "name": "Schoellkopf v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=01-25-00156-CR&coa=coa01",
+          "meta": "01-25-00156-CR · Brazoria County",
+          "offense": "Cruelty to an animal",
+          "issue": "Deadly weapon finding requires a human victim (State agreed)",
+          "resultLabel": "Result",
+          "result": "Deadly weapon finding deleted; sentence unchanged",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "The high court is reviewing",
+      "subtitle": "The defendant won in the court of appeals, but the Court of Criminal Appeals has agreed to take another look.",
+      "cases": [
+        {
+          "name": "Akinrinlola v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=01-24-00410-CR&coa=coa01",
+          "meta": "01-24-00410, -00413-CR · Galveston County",
+          "offense": "Possession with intent to deliver ketamine; organized criminal activity",
+          "issue": "Arrested without probable cause; phone evidence should have been suppressed",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New trial",
+          "note": ""
+        },
+        {
+          "name": "Bacon v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-23-00939-CR&coa=coa14",
+          "meta": "14-23-00939-CR · Harris County",
+          "offense": "DWI",
+          "issue": "Jury charge allowed conviction on an unsupported intoxication theory",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New trial",
+          "note": ""
+        },
+        {
+          "name": "Aguirre v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-25-00214-CR&coa=coa14",
+          "meta": "14-25-00214-CR · Harris County",
+          "offense": "Murder",
+          "issue": "Judge suggested a \"60 percent\" burden of proof in voir dire",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New trial",
+          "note": ""
+        },
+        {
+          "name": "Vigil v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-24-00707-CR&coa=coa14",
+          "meta": "14-24-00707-CR · Galveston County",
+          "offense": "Capital murder",
+          "issue": "Legally insufficient evidence",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "Reduced to murder; new punishment",
+          "note": ""
+        },
+        {
+          "name": "Pham v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-25-00295-CR&coa=coa14",
+          "meta": "14-25-00295-CR · Harris County",
+          "offense": "Organized criminal activity / promotion of prostitution",
+          "issue": "Jury could not change its verdict to the greater offense",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "Lesser conviction reinstated; new punishment",
+          "note": "Review granted Oct. 8"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "title": "Further review still possible",
+      "subtitle": "A petition has been filed, or the time to seek review may still be open.",
+      "cases": [
+        {
+          "name": "Smith v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-23-00048-CR&coa=coa14",
+          "meta": "14-23-00048-CR · Harris County",
+          "offense": "Aggravated assault",
+          "issue": "Masked witnesses violated confrontation; harm not disproved",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New trial",
+          "note": "Petition for review filed Aug. 7"
+        },
+        {
+          "name": "Diaz v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-23-00653-CR&coa=coa14",
+          "meta": "14-23-00653-CR · Harris County",
+          "offense": "Aggravated robbery",
+          "issue": "Judge's comments on failure to testify",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New punishment",
+          "note": "Petition for review filed July 30"
+        },
+        {
+          "name": "Hall v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-24-00632-CR&coa=coa14",
+          "meta": "14-24-00632-CR · Harris County",
+          "offense": "Murder",
+          "issue": "Sudden passion instruction refused",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New punishment",
+          "note": "Petition for review filed Aug. 31"
+        },
+        {
+          "name": "Hernandez v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-25-00292-CR&coa=coa14",
+          "meta": "14-25-00292-CR · Harris County",
+          "offense": "Capital murder",
+          "issue": "Voir dire closed to the public",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New trial",
+          "note": "Petition for review filed July 22"
+        },
+        {
+          "name": "Washington v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-26-00020-CR&coa=coa14",
+          "meta": "14-26-00020-CR · Brazoria County",
+          "offense": "Probation revocation (methamphetamine possession)",
+          "issue": "Judge did not consider the full punishment range",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "Revocation stands; new sentencing",
+          "note": "Petition for review filed Nov. 20"
+        },
+        {
+          "name": "Pollard v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=01-24-00877-CR&coa=coa01",
+          "meta": "01-24-00877-CR · Chambers County",
+          "offense": "DWI",
+          "issue": "Unlawful stop",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New trial",
+          "note": "Opinion on rehearing Dec. 4; time remains for further review"
+        },
+        {
+          "name": "Aguilar v. State",
+          "docketUrl": "https://search.txcourts.gov/Case.aspx?cn=14-25-00871-CR&coa=coa14",
+          "meta": "14-25-00871-CR · Brazoria County",
+          "offense": "Deadly conduct",
+          "issue": "Judge refused to consider probation",
+          "resultLabel": "Relief ordered, not yet final",
+          "result": "New punishment",
+          "note": "Petition was due Dec. 10; none shown yet"
+        }
+      ]
+    }
+  ]
+}

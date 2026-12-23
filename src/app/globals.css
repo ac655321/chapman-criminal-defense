@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #0B1320;
+  --color-obsidian-soft: #111C2E;
+  --color-obsidian-card: #162339;
+  --color-obsidian-border: #22324D;
+  --color-alabaster: #F7F5F0;
+  --color-parchment: #EFECE4;
+  --color-ivory: #FCFBF8;
+  --color-brass: #B8925A;
+  --color-brass-light: #D1AE78;
+  --color-brass-dark: #8F6D3B;
+  --color-ink: #141C2B;
+  --color-ink-muted: #4A5568;
+  --color-slate-line: #DDD7CB;
+
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(184, 146, 90, 0.25);
+    color: #0B1320;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-meta {
+  font-family: var(--font-mono);
+}
+
+/* Subtle architectural grid texture for dark obsidian bands */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(184, 146, 90, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 146, 90, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Refined prose styling for MDX legal guides */
+.legal-prose h2 {
+  font-family: var(--font-serif);
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--color-ink);
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.015em;
+}
+
+.legal-prose h3 {
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
+  line-height: 1.35;
+  font-weight: 500;
+  color: var(--color-ink);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.legal-prose p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: #2D3748;
+  margin-bottom: 1.25rem;
+}
+
+.legal-prose ul,
+.legal-prose ol {
+  margin-bottom: 1.5rem;
+  padding-left: 1.35rem;
+}
+
+.legal-prose ul {
+  list-style-type: disc;
+}
+
+.legal-prose ol {
+  list-style-type: decimal;
+}
+
+.legal-prose li {
+  font-size: 1.03125rem;
+  line-height: 1.75;
+  color: #2D3748;
+  margin-bottom: 0.55rem;
+}
+
+.legal-prose li strong {
+  color: var(--color-ink);
+}
+
+.legal-prose blockquote {
+  border-left: 3px solid var(--color-brass);
+  background-color: var(--color-parchment);
+  padding: 1.25rem 1.5rem;
+  margin: 1.75rem 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.125rem;
+  color: var(--color-ink);
+}
+
+.legal-prose a {
+  color: var(--color-brass-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.legal-prose a:hover {
+  color: var(--color-obsidian);
+}

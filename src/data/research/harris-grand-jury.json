@@ -1,0 +1,849 @@
+{
+  "asOf": "December 12, 2026",
+  "years": [
+    "2025",
+    "2024",
+    "2023",
+    "2022"
+  ],
+  "charges": [
+    [
+      "allFel",
+      "All Felony Grand Jury Actions"
+    ],
+    [
+      "dwichild",
+      "DWI with a Child Passenger (SJF)"
+    ],
+    [
+      "dwi3",
+      "DWI — 3rd or More (3rd-Deg. Felony)"
+    ],
+    [
+      "strangle",
+      "Family Assault — Impeding Breath (Felony)"
+    ],
+    [
+      "fvprior",
+      "Family Assault w/ Prior Conviction (Felony)"
+    ],
+    [
+      "aggassault",
+      "Aggravated Assault (Felony)"
+    ],
+    [
+      "pg1small",
+      "Drug Possession (PG 1, Under 1g — SJF)"
+    ],
+    [
+      "pg1mid",
+      "Drug Possession (PG 1, 1g to 4g — 3rd Deg.)"
+    ],
+    [
+      "pg1high",
+      "Drug Possession (PG 1, 4g to 200g — 2nd Deg.)"
+    ],
+    [
+      "theftfel",
+      "Felony Theft ($2,500 to $30,000 — SJF)"
+    ],
+    [
+      "felongun",
+      "Felon in Possession of a Firearm (3rd Deg.)"
+    ],
+    [
+      "evadeveh",
+      "Evading Arrest in a Vehicle (3rd Deg.)"
+    ],
+    [
+      "uumv",
+      "Unauthorized Use of a Motor Vehicle (SJF)"
+    ],
+    [
+      "burghab",
+      "Burglary of a Habitation (2nd Deg.)"
+    ],
+    [
+      "robbery",
+      "Robbery (2nd Deg.)"
+    ],
+    [
+      "aggrob",
+      "Aggravated Robbery (1st Deg.)"
+    ],
+    [
+      "orgcrime",
+      "Engaging in Organized Criminal Activity"
+    ],
+    [
+      "solicitation",
+      "Solicitation of Prostitution (SJF)"
+    ],
+    [
+      "murder",
+      "Murder (1st Deg.)"
+    ],
+    [
+      "sexassault",
+      "Sexual Assault (2nd Deg.)"
+    ],
+    [
+      "childinj",
+      "Injury to a Child (Felony)"
+    ]
+  ],
+  "byYear": {
+    "y2025": {
+      "allFel": {
+        "total": 34218,
+        "indicted": 33595,
+        "noBill": 623,
+        "noBillPct": 1.8
+      },
+      "dwichild": {
+        "total": 249,
+        "indicted": 244,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "dwi3": {
+        "total": 865,
+        "indicted": 860,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "dwi2": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi15": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi1": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "afv": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "strangle": {
+        "total": 1789,
+        "indicted": 1729,
+        "noBill": 60,
+        "noBillPct": 3.4
+      },
+      "fvprior": {
+        "total": 1163,
+        "indicted": 1140,
+        "noBill": 23,
+        "noBillPct": 2
+      },
+      "assault": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "aggassault": {
+        "total": 4143,
+        "indicted": 3952,
+        "noBill": 191,
+        "noBillPct": 4.6
+      },
+      "threat": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "pg1small": {
+        "total": 2199,
+        "indicted": 2188,
+        "noBill": 11,
+        "noBillPct": 0.5
+      },
+      "pg1mid": {
+        "total": 1134,
+        "indicted": 1129,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "pg1high": {
+        "total": 779,
+        "indicted": 775,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "theftlow": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftmid": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftfel": {
+        "total": 820,
+        "indicted": 815,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "carry": {
+        "total": 235,
+        "indicted": 235,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "felongun": {
+        "total": 1123,
+        "indicted": 1116,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "evadefoot": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "evadeveh": {
+        "total": 1580,
+        "indicted": 1566,
+        "noBill": 14,
+        "noBillPct": 0.9
+      },
+      "uumv": {
+        "total": 1039,
+        "indicted": 1035,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "burghab": {
+        "total": 659,
+        "indicted": 653,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "robbery": {
+        "total": 669,
+        "indicted": 655,
+        "noBill": 14,
+        "noBillPct": 2.1
+      },
+      "aggrob": {
+        "total": 933,
+        "indicted": 923,
+        "noBill": 10,
+        "noBillPct": 1.1
+      },
+      "orgcrime": {
+        "total": 220,
+        "indicted": 220,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "solicitation": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "murder": {
+        "total": 207,
+        "indicted": 205,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "sexassault": {
+        "total": 156,
+        "indicted": 151,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "childinj": {
+        "total": 434,
+        "indicted": 396,
+        "noBill": 38,
+        "noBillPct": 8.8
+      }
+    },
+    "y2024": {
+      "allFel": {
+        "total": 37472,
+        "indicted": 36800,
+        "noBill": 672,
+        "noBillPct": 1.8
+      },
+      "dwichild": {
+        "total": 285,
+        "indicted": 284,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "dwi3": {
+        "total": 915,
+        "indicted": 913,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "dwi2": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi15": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi1": {
+        "total": 1,
+        "indicted": 0,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "afv": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "strangle": {
+        "total": 1895,
+        "indicted": 1829,
+        "noBill": 66,
+        "noBillPct": 3.5
+      },
+      "fvprior": {
+        "total": 1295,
+        "indicted": 1263,
+        "noBill": 32,
+        "noBillPct": 2.5
+      },
+      "assault": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "aggassault": {
+        "total": 4749,
+        "indicted": 4550,
+        "noBill": 199,
+        "noBillPct": 4.2
+      },
+      "threat": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "pg1small": {
+        "total": 2359,
+        "indicted": 2348,
+        "noBill": 11,
+        "noBillPct": 0.5
+      },
+      "pg1mid": {
+        "total": 1271,
+        "indicted": 1267,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "pg1high": {
+        "total": 803,
+        "indicted": 803,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftlow": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftmid": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftfel": {
+        "total": 782,
+        "indicted": 778,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "carry": {
+        "total": 398,
+        "indicted": 389,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "felongun": {
+        "total": 1149,
+        "indicted": 1132,
+        "noBill": 17,
+        "noBillPct": 1.5
+      },
+      "evadefoot": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "evadeveh": {
+        "total": 1579,
+        "indicted": 1570,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "uumv": {
+        "total": 1256,
+        "indicted": 1249,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "burghab": {
+        "total": 683,
+        "indicted": 668,
+        "noBill": 15,
+        "noBillPct": 2.2
+      },
+      "robbery": {
+        "total": 730,
+        "indicted": 721,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "aggrob": {
+        "total": 1167,
+        "indicted": 1143,
+        "noBill": 24,
+        "noBillPct": 2.1
+      },
+      "orgcrime": {
+        "total": 279,
+        "indicted": 278,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "solicitation": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "murder": {
+        "total": 239,
+        "indicted": 228,
+        "noBill": 11,
+        "noBillPct": 4.6
+      },
+      "sexassault": {
+        "total": 245,
+        "indicted": 231,
+        "noBill": 14,
+        "noBillPct": 5.7
+      },
+      "childinj": {
+        "total": 481,
+        "indicted": 451,
+        "noBill": 30,
+        "noBillPct": 6.2
+      }
+    },
+    "y2023": {
+      "allFel": {
+        "total": 38848,
+        "indicted": 38298,
+        "noBill": 550,
+        "noBillPct": 1.4
+      },
+      "dwichild": {
+        "total": 251,
+        "indicted": 249,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "dwi3": {
+        "total": 957,
+        "indicted": 957,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi2": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi15": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi1": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "afv": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "strangle": {
+        "total": 1780,
+        "indicted": 1739,
+        "noBill": 41,
+        "noBillPct": 2.3
+      },
+      "fvprior": {
+        "total": 1399,
+        "indicted": 1368,
+        "noBill": 31,
+        "noBillPct": 2.2
+      },
+      "assault": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "aggassault": {
+        "total": 4750,
+        "indicted": 4609,
+        "noBill": 141,
+        "noBillPct": 3
+      },
+      "threat": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "pg1small": {
+        "total": 1340,
+        "indicted": 1338,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "pg1mid": {
+        "total": 960,
+        "indicted": 959,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "pg1high": {
+        "total": 775,
+        "indicted": 773,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "theftlow": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftmid": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftfel": {
+        "total": 1009,
+        "indicted": 1002,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "carry": {
+        "total": 527,
+        "indicted": 523,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "felongun": {
+        "total": 1308,
+        "indicted": 1297,
+        "noBill": 11,
+        "noBillPct": 0.8
+      },
+      "evadefoot": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "evadeveh": {
+        "total": 1930,
+        "indicted": 1921,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "uumv": {
+        "total": 1709,
+        "indicted": 1699,
+        "noBill": 10,
+        "noBillPct": 0.6
+      },
+      "burghab": {
+        "total": 718,
+        "indicted": 710,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "robbery": {
+        "total": 816,
+        "indicted": 810,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "aggrob": {
+        "total": 1397,
+        "indicted": 1373,
+        "noBill": 24,
+        "noBillPct": 1.7
+      },
+      "orgcrime": {
+        "total": 159,
+        "indicted": 158,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "solicitation": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "murder": {
+        "total": 229,
+        "indicted": 223,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "sexassault": {
+        "total": 176,
+        "indicted": 170,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "childinj": {
+        "total": 540,
+        "indicted": 510,
+        "noBill": 30,
+        "noBillPct": 5.6
+      }
+    },
+    "y2022": {
+      "allFel": {
+        "total": 38831,
+        "indicted": 38437,
+        "noBill": 394,
+        "noBillPct": 1
+      },
+      "dwichild": {
+        "total": 292,
+        "indicted": 290,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "dwi3": {
+        "total": 914,
+        "indicted": 914,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi2": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi15": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "dwi1": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "afv": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "strangle": {
+        "total": 1620,
+        "indicted": 1591,
+        "noBill": 29,
+        "noBillPct": 1.8
+      },
+      "fvprior": {
+        "total": 1380,
+        "indicted": 1366,
+        "noBill": 14,
+        "noBillPct": 1
+      },
+      "assault": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "aggassault": {
+        "total": 4749,
+        "indicted": 4640,
+        "noBill": 109,
+        "noBillPct": 2.3
+      },
+      "threat": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "pg1small": {
+        "total": 2437,
+        "indicted": 2431,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "pg1mid": {
+        "total": 1456,
+        "indicted": 1453,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "pg1high": {
+        "total": 1019,
+        "indicted": 1016,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "theftlow": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftmid": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "theftfel": {
+        "total": 908,
+        "indicted": 903,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "carry": {
+        "total": 555,
+        "indicted": 553,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "felongun": {
+        "total": 1678,
+        "indicted": 1665,
+        "noBill": 13,
+        "noBillPct": 0.8
+      },
+      "evadefoot": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "evadeveh": {
+        "total": 1844,
+        "indicted": 1841,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "uumv": {
+        "total": 1247,
+        "indicted": 1247,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "burghab": {
+        "total": 702,
+        "indicted": 690,
+        "noBill": 12,
+        "noBillPct": 1.7
+      },
+      "robbery": {
+        "total": 757,
+        "indicted": 750,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "aggrob": {
+        "total": 1302,
+        "indicted": 1283,
+        "noBill": 19,
+        "noBillPct": 1.5
+      },
+      "orgcrime": {
+        "total": 225,
+        "indicted": 224,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "solicitation": {
+        "total": 0,
+        "indicted": 0,
+        "noBill": 0,
+        "noBillPct": null
+      },
+      "murder": {
+        "total": 256,
+        "indicted": 250,
+        "noBill": -1,
+        "noBillPct": null
+      },
+      "sexassault": {
+        "total": 100,
+        "indicted": 88,
+        "noBill": 12,
+        "noBillPct": 12
+      },
+      "childinj": {
+        "total": 447,
+        "indicted": 425,
+        "noBill": 22,
+        "noBillPct": 4.9
+      }
+    }
+  }
+}

@@ -1,0 +1,1638 @@
+{
+  "asOf": "December 12, 2026",
+  "years": [
+    "2025",
+    "2024",
+    "2023",
+    "2022"
+  ],
+  "charges": [
+    [
+      "all",
+      "All Criminal Charges",
+      "all"
+    ],
+    [
+      "allMisd",
+      "All Misdemeanors",
+      "misd"
+    ],
+    [
+      "allFel",
+      "All Felonies",
+      "fel"
+    ],
+    [
+      "dwichild",
+      "DWI with a Child Passenger (SJF)",
+      "fel"
+    ],
+    [
+      "dwi3",
+      "DWI — 3rd or More (3rd-Deg. Felony)",
+      "fel"
+    ],
+    [
+      "dwi2",
+      "DWI — 2nd Offense (Class A Misd.)",
+      "misd"
+    ],
+    [
+      "dwi15",
+      "DWI — 1st Offense, BAC ≥ 0.15 (Class A)",
+      "misd"
+    ],
+    [
+      "dwi1",
+      "DWI — 1st Offense, BAC < 0.15 (Class B)",
+      "misd"
+    ],
+    [
+      "afv",
+      "Assault — Family Member (Misdemeanor)",
+      "misd"
+    ],
+    [
+      "strangle",
+      "Family Assault — Impeding Breath (Felony)",
+      "fel"
+    ],
+    [
+      "fvprior",
+      "Family Assault w/ Prior Conviction (Felony)",
+      "fel"
+    ],
+    [
+      "assault",
+      "Assault — Bodily Injury (Non-Family)",
+      "misd"
+    ],
+    [
+      "aggassault",
+      "Aggravated Assault (Felony)",
+      "fel"
+    ],
+    [
+      "threat",
+      "Terroristic Threat — Family / Household",
+      "misd"
+    ],
+    [
+      "pg1small",
+      "Drug Possession (PG 1, Under 1g — SJF)",
+      "fel"
+    ],
+    [
+      "pg1mid",
+      "Drug Possession (PG 1, 1g to 4g — 3rd Deg.)",
+      "fel"
+    ],
+    [
+      "pg1high",
+      "Drug Possession (PG 1, 4g to 200g — 2nd Deg.)",
+      "fel"
+    ],
+    [
+      "theftlow",
+      "Theft ($100 to $750 — Misdemeanor)",
+      "misd"
+    ],
+    [
+      "theftmid",
+      "Theft ($750 to $2,500 — Misdemeanor)",
+      "misd"
+    ],
+    [
+      "theftfel",
+      "Felony Theft ($2,500 to $30,000 — SJF)",
+      "fel"
+    ],
+    [
+      "carry",
+      "Unlawful Carrying of a Weapon (UCW)",
+      "misd"
+    ],
+    [
+      "felongun",
+      "Felon in Possession of a Firearm (3rd Deg.)",
+      "fel"
+    ],
+    [
+      "evadefoot",
+      "Evading Arrest on Foot (Misdemeanor)",
+      "misd"
+    ],
+    [
+      "evadeveh",
+      "Evading Arrest in a Vehicle (3rd Deg.)",
+      "fel"
+    ],
+    [
+      "uumv",
+      "Unauthorized Use of a Motor Vehicle (SJF)",
+      "fel"
+    ],
+    [
+      "burghab",
+      "Burglary of a Habitation (2nd Deg.)",
+      "fel"
+    ],
+    [
+      "robbery",
+      "Robbery (2nd Deg.)",
+      "fel"
+    ],
+    [
+      "aggrob",
+      "Aggravated Robbery (1st Deg.)",
+      "fel"
+    ],
+    [
+      "orgcrime",
+      "Engaging in Organized Criminal Activity",
+      "fel"
+    ],
+    [
+      "solicitation",
+      "Solicitation of Prostitution (SJF)",
+      "fel"
+    ],
+    [
+      "murder",
+      "Murder (1st Deg.)",
+      "fel"
+    ],
+    [
+      "sexassault",
+      "Sexual Assault (2nd Deg.)",
+      "fel"
+    ],
+    [
+      "childinj",
+      "Injury to a Child (Felony)",
+      "fel"
+    ]
+  ],
+  "byYear": {
+    "y2025": {
+      "all": {
+        "total": 99027,
+        "denied": 5708,
+        "unsecured": 26356,
+        "referMag": 5922,
+        "pricedCount": 87060,
+        "p25": 100,
+        "median": 2500,
+        "p75": 10000,
+        "p90": 40000
+      },
+      "allMisd": {
+        "total": 51497,
+        "denied": 125,
+        "unsecured": 26130,
+        "referMag": 1467,
+        "pricedCount": 49786,
+        "p25": 100,
+        "median": 100,
+        "p75": 1055,
+        "p90": 5000
+      },
+      "allFel": {
+        "total": 44979,
+        "denied": 4613,
+        "unsecured": 212,
+        "referMag": 4092,
+        "pricedCount": 36171,
+        "p25": 5000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 75000
+      },
+      "dwichild": {
+        "total": 274,
+        "denied": 48,
+        "unsecured": 0,
+        "referMag": 10,
+        "pricedCount": 216,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 15000,
+        "p90": 27500
+      },
+      "dwi3": {
+        "total": 952,
+        "denied": 184,
+        "unsecured": -1,
+        "referMag": 39,
+        "pricedCount": 728,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "dwi2": {
+        "total": 1624,
+        "denied": 12,
+        "unsecured": 605,
+        "referMag": 52,
+        "pricedCount": 1551,
+        "p25": 100,
+        "median": 501,
+        "p75": 3500,
+        "p90": 6000
+      },
+      "dwi15": {
+        "total": 2370,
+        "denied": -1,
+        "unsecured": 1659,
+        "referMag": 13,
+        "pricedCount": 2345,
+        "p25": 100,
+        "median": 100,
+        "p75": 110,
+        "p90": 2501
+      },
+      "dwi1": {
+        "total": 7110,
+        "denied": 32,
+        "unsecured": 5441,
+        "referMag": 35,
+        "pricedCount": 7038,
+        "p25": 100,
+        "median": 100,
+        "p75": 100,
+        "p90": 2002
+      },
+      "afv": {
+        "total": 5494,
+        "denied": -1,
+        "unsecured": 76,
+        "referMag": 444,
+        "pricedCount": 5007,
+        "p25": 1000,
+        "median": 2500,
+        "p75": 5000,
+        "p90": 5010
+      },
+      "strangle": {
+        "total": 2159,
+        "denied": 172,
+        "unsecured": 25,
+        "referMag": 156,
+        "pricedCount": 1829,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 35000,
+        "p90": 60000
+      },
+      "fvprior": {
+        "total": 1464,
+        "denied": 131,
+        "unsecured": 14,
+        "referMag": 120,
+        "pricedCount": 1210,
+        "p25": 15000,
+        "median": 25000,
+        "p75": 45000,
+        "p90": 75000
+      },
+      "assault": {
+        "total": 2712,
+        "denied": -1,
+        "unsecured": 1429,
+        "referMag": 87,
+        "pricedCount": 2614,
+        "p25": 100,
+        "median": 100,
+        "p75": 1000,
+        "p90": 5000
+      },
+      "aggassault": {
+        "total": 5002,
+        "denied": 306,
+        "unsecured": 17,
+        "referMag": 363,
+        "pricedCount": 4327,
+        "p25": 15000,
+        "median": 30000,
+        "p75": 50000,
+        "p90": 80000
+      },
+      "threat": {
+        "total": 886,
+        "denied": -1,
+        "unsecured": 30,
+        "referMag": 60,
+        "pricedCount": 824,
+        "p25": 1000,
+        "median": 2500,
+        "p75": 5000,
+        "p90": 10000
+      },
+      "pg1small": {
+        "total": 4006,
+        "denied": 430,
+        "unsecured": -1,
+        "referMag": 259,
+        "pricedCount": 3317,
+        "p25": 1500,
+        "median": 5000,
+        "p75": 10000,
+        "p90": 15000
+      },
+      "pg1mid": {
+        "total": 1761,
+        "denied": 238,
+        "unsecured": 0,
+        "referMag": 104,
+        "pricedCount": 1419,
+        "p25": 3000,
+        "median": 5000,
+        "p75": 15000,
+        "p90": 25000
+      },
+      "pg1high": {
+        "total": 1052,
+        "denied": 194,
+        "unsecured": -1,
+        "referMag": 69,
+        "pricedCount": 788,
+        "p25": 10000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "theftlow": {
+        "total": 3001,
+        "denied": 10,
+        "unsecured": 1605,
+        "referMag": 58,
+        "pricedCount": 2930,
+        "p25": 100,
+        "median": 100,
+        "p75": 602,
+        "p90": 2501
+      },
+      "theftmid": {
+        "total": 794,
+        "denied": -1,
+        "unsecured": 341,
+        "referMag": 44,
+        "pricedCount": 746,
+        "p25": 100,
+        "median": 101,
+        "p75": 1500,
+        "p90": 5000
+      },
+      "theftfel": {
+        "total": 1133,
+        "denied": 142,
+        "unsecured": 29,
+        "referMag": 180,
+        "pricedCount": 811,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "carry": {
+        "total": 3140,
+        "denied": 42,
+        "unsecured": 2268,
+        "referMag": 55,
+        "pricedCount": 3038,
+        "p25": 100,
+        "median": 100,
+        "p75": 100,
+        "p90": 5000
+      },
+      "felongun": {
+        "total": 1344,
+        "denied": 170,
+        "unsecured": -1,
+        "referMag": 95,
+        "pricedCount": 1079,
+        "p25": 10000,
+        "median": 25000,
+        "p75": 50000,
+        "p90": 75000
+      },
+      "evadefoot": {
+        "total": 1804,
+        "denied": -1,
+        "unsecured": 797,
+        "referMag": 35,
+        "pricedCount": 1763,
+        "p25": 100,
+        "median": 110,
+        "p75": 1011,
+        "p90": 5000
+      },
+      "evadeveh": {
+        "total": 1933,
+        "denied": 237,
+        "unsecured": -1,
+        "referMag": 101,
+        "pricedCount": 1591,
+        "p25": 5000,
+        "median": 12500,
+        "p75": 25000,
+        "p90": 50000
+      },
+      "uumv": {
+        "total": 1391,
+        "denied": 198,
+        "unsecured": -1,
+        "referMag": 142,
+        "pricedCount": 1050,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 20000,
+        "p90": 30000
+      },
+      "burghab": {
+        "total": 816,
+        "denied": 75,
+        "unsecured": -1,
+        "referMag": 102,
+        "pricedCount": 639,
+        "p25": 15000,
+        "median": 25000,
+        "p75": 40000,
+        "p90": 75000
+      },
+      "robbery": {
+        "total": 793,
+        "denied": 74,
+        "unsecured": -1,
+        "referMag": 61,
+        "pricedCount": 658,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 75000
+      },
+      "aggrob": {
+        "total": 1049,
+        "denied": 105,
+        "unsecured": -1,
+        "referMag": 87,
+        "pricedCount": 853,
+        "p25": 40000,
+        "median": 60000,
+        "p75": 100000,
+        "p90": 150000
+      },
+      "orgcrime": {
+        "total": 283,
+        "denied": 40,
+        "unsecured": -1,
+        "referMag": 25,
+        "pricedCount": 218,
+        "p25": 10000,
+        "median": 25000,
+        "p75": 50000,
+        "p90": 100000
+      },
+      "solicitation": {
+        "total": 0,
+        "denied": 0,
+        "unsecured": 0,
+        "referMag": 0,
+        "pricedCount": 0,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "p90": null
+      },
+      "murder": {
+        "total": 223,
+        "denied": 19,
+        "unsecured": 0,
+        "referMag": -1,
+        "pricedCount": 174,
+        "p25": 150000,
+        "median": 250000,
+        "p75": 500000,
+        "p90": 500000
+      },
+      "sexassault": {
+        "total": 187,
+        "denied": 10,
+        "unsecured": -1,
+        "referMag": 21,
+        "pricedCount": 156,
+        "p25": 40000,
+        "median": 50000,
+        "p75": 100000,
+        "p90": 200000
+      },
+      "childinj": {
+        "total": 556,
+        "denied": 33,
+        "unsecured": -1,
+        "referMag": 43,
+        "pricedCount": 479,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 25000,
+        "p90": 50000
+      }
+    },
+    "y2024": {
+      "all": {
+        "total": 102054,
+        "denied": 6808,
+        "unsecured": 26765,
+        "referMag": 5926,
+        "pricedCount": 89035,
+        "p25": 100,
+        "median": 2010,
+        "p75": 10000,
+        "p90": 35000
+      },
+      "allMisd": {
+        "total": 52497,
+        "denied": 146,
+        "unsecured": 26472,
+        "referMag": 1465,
+        "pricedCount": 50802,
+        "p25": 100,
+        "median": 100,
+        "p75": 1107,
+        "p90": 5000
+      },
+      "allFel": {
+        "total": 46871,
+        "denied": 5745,
+        "unsecured": 247,
+        "referMag": 3883,
+        "pricedCount": 37133,
+        "p25": 5000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 60000
+      },
+      "dwichild": {
+        "total": 322,
+        "denied": 78,
+        "unsecured": 0,
+        "referMag": -1,
+        "pricedCount": 237,
+        "p25": 2500,
+        "median": 7500,
+        "p75": 10000,
+        "p90": 20000
+      },
+      "dwi3": {
+        "total": 994,
+        "denied": 249,
+        "unsecured": -1,
+        "referMag": 47,
+        "pricedCount": 695,
+        "p25": 10000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "dwi2": {
+        "total": 1700,
+        "denied": -1,
+        "unsecured": 729,
+        "referMag": 55,
+        "pricedCount": 1635,
+        "p25": 100,
+        "median": 500,
+        "p75": 3000,
+        "p90": 5007
+      },
+      "dwi15": {
+        "total": 2537,
+        "denied": 27,
+        "unsecured": 1901,
+        "referMag": 11,
+        "pricedCount": 2494,
+        "p25": 100,
+        "median": 100,
+        "p75": 101,
+        "p90": 2501
+      },
+      "dwi1": {
+        "total": 6967,
+        "denied": 39,
+        "unsecured": 5543,
+        "referMag": 27,
+        "pricedCount": 6896,
+        "p25": 100,
+        "median": 100,
+        "p75": 100,
+        "p90": 1509
+      },
+      "afv": {
+        "total": 6145,
+        "denied": -1,
+        "unsecured": 104,
+        "referMag": 503,
+        "pricedCount": 5617,
+        "p25": 1000,
+        "median": 2000,
+        "p75": 3000,
+        "p90": 5000
+      },
+      "strangle": {
+        "total": 2249,
+        "denied": 176,
+        "unsecured": 21,
+        "referMag": 134,
+        "pricedCount": 1938,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "fvprior": {
+        "total": 1632,
+        "denied": 116,
+        "unsecured": -1,
+        "referMag": 138,
+        "pricedCount": 1378,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 60000
+      },
+      "assault": {
+        "total": 2735,
+        "denied": -1,
+        "unsecured": 1523,
+        "referMag": 64,
+        "pricedCount": 2656,
+        "p25": 100,
+        "median": 100,
+        "p75": 1000,
+        "p90": 5000
+      },
+      "aggassault": {
+        "total": 5591,
+        "denied": 395,
+        "unsecured": 18,
+        "referMag": 325,
+        "pricedCount": 4865,
+        "p25": 15000,
+        "median": 25000,
+        "p75": 50000,
+        "p90": 75000
+      },
+      "threat": {
+        "total": 1154,
+        "denied": -1,
+        "unsecured": 35,
+        "referMag": 85,
+        "pricedCount": 1066,
+        "p25": 1000,
+        "median": 2500,
+        "p75": 5000,
+        "p90": 10000
+      },
+      "pg1small": {
+        "total": 3645,
+        "denied": 547,
+        "unsecured": -1,
+        "referMag": 191,
+        "pricedCount": 2907,
+        "p25": 1000,
+        "median": 2500,
+        "p75": 5000,
+        "p90": 10000
+      },
+      "pg1mid": {
+        "total": 1825,
+        "denied": 284,
+        "unsecured": -1,
+        "referMag": 110,
+        "pricedCount": 1430,
+        "p25": 2500,
+        "median": 5000,
+        "p75": 10000,
+        "p90": 20000
+      },
+      "pg1high": {
+        "total": 1070,
+        "denied": 222,
+        "unsecured": 0,
+        "referMag": 72,
+        "pricedCount": 776,
+        "p25": 7500,
+        "median": 14500,
+        "p75": 25000,
+        "p90": 40000
+      },
+      "theftlow": {
+        "total": 3022,
+        "denied": -1,
+        "unsecured": 1683,
+        "referMag": 54,
+        "pricedCount": 2962,
+        "p25": 100,
+        "median": 100,
+        "p75": 510,
+        "p90": 2500
+      },
+      "theftmid": {
+        "total": 787,
+        "denied": -1,
+        "unsecured": 384,
+        "referMag": 27,
+        "pricedCount": 756,
+        "p25": 100,
+        "median": 101,
+        "p75": 1501,
+        "p90": 5000
+      },
+      "theftfel": {
+        "total": 1022,
+        "denied": 141,
+        "unsecured": 20,
+        "referMag": 133,
+        "pricedCount": 748,
+        "p25": 5000,
+        "median": 7500,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "carry": {
+        "total": 3699,
+        "denied": 46,
+        "unsecured": 2502,
+        "referMag": 56,
+        "pricedCount": 3594,
+        "p25": 100,
+        "median": 100,
+        "p75": 1000,
+        "p90": 10000
+      },
+      "felongun": {
+        "total": 1329,
+        "denied": 188,
+        "unsecured": -1,
+        "referMag": 97,
+        "pricedCount": 1044,
+        "p25": 10000,
+        "median": 25000,
+        "p75": 45000,
+        "p90": 75000
+      },
+      "evadefoot": {
+        "total": 2075,
+        "denied": -1,
+        "unsecured": 927,
+        "referMag": 42,
+        "pricedCount": 2028,
+        "p25": 100,
+        "median": 200,
+        "p75": 1500,
+        "p90": 5000
+      },
+      "evadeveh": {
+        "total": 1868,
+        "denied": 278,
+        "unsecured": -1,
+        "referMag": 97,
+        "pricedCount": 1493,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 25000,
+        "p90": 50000
+      },
+      "uumv": {
+        "total": 1587,
+        "denied": 280,
+        "unsecured": -1,
+        "referMag": 156,
+        "pricedCount": 1151,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "burghab": {
+        "total": 836,
+        "denied": 75,
+        "unsecured": 11,
+        "referMag": 74,
+        "pricedCount": 687,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 60000
+      },
+      "robbery": {
+        "total": 856,
+        "denied": 93,
+        "unsecured": -1,
+        "referMag": 72,
+        "pricedCount": 691,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 50000
+      },
+      "aggrob": {
+        "total": 1253,
+        "denied": 114,
+        "unsecured": -1,
+        "referMag": 93,
+        "pricedCount": 1041,
+        "p25": 35000,
+        "median": 50000,
+        "p75": 100000,
+        "p90": 150000
+      },
+      "orgcrime": {
+        "total": 319,
+        "denied": 41,
+        "unsecured": -1,
+        "referMag": 29,
+        "pricedCount": 242,
+        "p25": 15000,
+        "median": 30000,
+        "p75": 50000,
+        "p90": 80000
+      },
+      "solicitation": {
+        "total": 0,
+        "denied": 0,
+        "unsecured": 0,
+        "referMag": 0,
+        "pricedCount": 0,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "p90": null
+      },
+      "murder": {
+        "total": 262,
+        "denied": 32,
+        "unsecured": 0,
+        "referMag": 28,
+        "pricedCount": 178,
+        "p25": 100000,
+        "median": 200000,
+        "p75": 400000,
+        "p90": 500000
+      },
+      "sexassault": {
+        "total": 287,
+        "denied": 25,
+        "unsecured": -1,
+        "referMag": 44,
+        "pricedCount": 218,
+        "p25": 26250,
+        "median": 50000,
+        "p75": 75000,
+        "p90": 132500
+      },
+      "childinj": {
+        "total": 613,
+        "denied": 37,
+        "unsecured": -1,
+        "referMag": 36,
+        "pricedCount": 540,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 25000,
+        "p90": 50000
+      }
+    },
+    "y2023": {
+      "all": {
+        "total": 98496,
+        "denied": 7538,
+        "unsecured": 25311,
+        "referMag": 5676,
+        "pricedCount": 85030,
+        "p25": 100,
+        "median": 2500,
+        "p75": 10000,
+        "p90": 35000
+      },
+      "allMisd": {
+        "total": 49363,
+        "denied": 107,
+        "unsecured": 25078,
+        "referMag": 1266,
+        "pricedCount": 47930,
+        "p25": 100,
+        "median": 101,
+        "p75": 1500,
+        "p90": 5000
+      },
+      "allFel": {
+        "total": 46692,
+        "denied": 6530,
+        "unsecured": 197,
+        "referMag": 3819,
+        "pricedCount": 36256,
+        "p25": 5000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 60000
+      },
+      "dwichild": {
+        "total": 269,
+        "denied": 60,
+        "unsecured": 0,
+        "referMag": -1,
+        "pricedCount": 207,
+        "p25": 2000,
+        "median": 5000,
+        "p75": 10000,
+        "p90": 25000
+      },
+      "dwi3": {
+        "total": 1021,
+        "denied": 272,
+        "unsecured": 0,
+        "referMag": 32,
+        "pricedCount": 716,
+        "p25": 10000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "dwi2": {
+        "total": 1730,
+        "denied": 13,
+        "unsecured": 792,
+        "referMag": 23,
+        "pricedCount": 1691,
+        "p25": 100,
+        "median": 500,
+        "p75": 2500,
+        "p90": 5000
+      },
+      "dwi15": {
+        "total": 2433,
+        "denied": -1,
+        "unsecured": 1942,
+        "referMag": -1,
+        "pricedCount": 2421,
+        "p25": 100,
+        "median": 100,
+        "p75": 100,
+        "p90": 1507
+      },
+      "dwi1": {
+        "total": 6443,
+        "denied": 34,
+        "unsecured": 5064,
+        "referMag": 24,
+        "pricedCount": 6379,
+        "p25": 100,
+        "median": 100,
+        "p75": 100,
+        "p90": 1507
+      },
+      "afv": {
+        "total": 6238,
+        "denied": 11,
+        "unsecured": 88,
+        "referMag": 491,
+        "pricedCount": 5725,
+        "p25": 1000,
+        "median": 2000,
+        "p75": 3000,
+        "p90": 5000
+      },
+      "strangle": {
+        "total": 2020,
+        "denied": 194,
+        "unsecured": 17,
+        "referMag": 112,
+        "pricedCount": 1714,
+        "p25": 7500,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "fvprior": {
+        "total": 1624,
+        "denied": 182,
+        "unsecured": -1,
+        "referMag": 112,
+        "pricedCount": 1329,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 35000,
+        "p90": 51000
+      },
+      "assault": {
+        "total": 2362,
+        "denied": -1,
+        "unsecured": 1457,
+        "referMag": 37,
+        "pricedCount": 2320,
+        "p25": 100,
+        "median": 100,
+        "p75": 1000,
+        "p90": 5000
+      },
+      "aggassault": {
+        "total": 5514,
+        "denied": 485,
+        "unsecured": 19,
+        "referMag": 342,
+        "pricedCount": 4684,
+        "p25": 15000,
+        "median": 25000,
+        "p75": 50000,
+        "p90": 75000
+      },
+      "threat": {
+        "total": 1298,
+        "denied": -1,
+        "unsecured": 33,
+        "referMag": 85,
+        "pricedCount": 1211,
+        "p25": 1000,
+        "median": 2500,
+        "p75": 5000,
+        "p90": 5010
+      },
+      "pg1small": {
+        "total": 2240,
+        "denied": 318,
+        "unsecured": -1,
+        "referMag": 138,
+        "pricedCount": 1783,
+        "p25": 1500,
+        "median": 2500,
+        "p75": 6000,
+        "p90": 15000
+      },
+      "pg1mid": {
+        "total": 1329,
+        "denied": 243,
+        "unsecured": -1,
+        "referMag": 95,
+        "pricedCount": 991,
+        "p25": 2500,
+        "median": 5000,
+        "p75": 10000,
+        "p90": 20000
+      },
+      "pg1high": {
+        "total": 1068,
+        "denied": 220,
+        "unsecured": 0,
+        "referMag": 85,
+        "pricedCount": 763,
+        "p25": 7500,
+        "median": 10000,
+        "p75": 25000,
+        "p90": 50000
+      },
+      "theftlow": {
+        "total": 2848,
+        "denied": -1,
+        "unsecured": 1643,
+        "referMag": 51,
+        "pricedCount": 2793,
+        "p25": 100,
+        "median": 100,
+        "p75": 510,
+        "p90": 2500
+      },
+      "theftmid": {
+        "total": 757,
+        "denied": -1,
+        "unsecured": 378,
+        "referMag": 16,
+        "pricedCount": 737,
+        "p25": 100,
+        "median": 101,
+        "p75": 1500,
+        "p90": 5000
+      },
+      "theftfel": {
+        "total": 1205,
+        "denied": 231,
+        "unsecured": 18,
+        "referMag": 133,
+        "pricedCount": 840,
+        "p25": 3000,
+        "median": 7500,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "carry": {
+        "total": 3885,
+        "denied": 85,
+        "unsecured": 2448,
+        "referMag": 70,
+        "pricedCount": 3726,
+        "p25": 100,
+        "median": 100,
+        "p75": 1500,
+        "p90": 15000
+      },
+      "felongun": {
+        "total": 1479,
+        "denied": 214,
+        "unsecured": -1,
+        "referMag": 105,
+        "pricedCount": 1154,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 75000
+      },
+      "evadefoot": {
+        "total": 2062,
+        "denied": -1,
+        "unsecured": 892,
+        "referMag": 40,
+        "pricedCount": 2017,
+        "p25": 100,
+        "median": 251,
+        "p75": 1500,
+        "p90": 5000
+      },
+      "evadeveh": {
+        "total": 2153,
+        "denied": 417,
+        "unsecured": -1,
+        "referMag": 136,
+        "pricedCount": 1598,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 25000,
+        "p90": 50000
+      },
+      "uumv": {
+        "total": 1997,
+        "denied": 394,
+        "unsecured": -1,
+        "referMag": 193,
+        "pricedCount": 1409,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "burghab": {
+        "total": 851,
+        "denied": 83,
+        "unsecured": -1,
+        "referMag": 73,
+        "pricedCount": 695,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 50000
+      },
+      "robbery": {
+        "total": 915,
+        "denied": 121,
+        "unsecured": -1,
+        "referMag": 68,
+        "pricedCount": 726,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 30000,
+        "p90": 60000
+      },
+      "aggrob": {
+        "total": 1537,
+        "denied": 193,
+        "unsecured": -1,
+        "referMag": 121,
+        "pricedCount": 1221,
+        "p25": 30000,
+        "median": 50000,
+        "p75": 100000,
+        "p90": 150000
+      },
+      "orgcrime": {
+        "total": 185,
+        "denied": 30,
+        "unsecured": -1,
+        "referMag": 16,
+        "pricedCount": 139,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 75000
+      },
+      "solicitation": {
+        "total": 0,
+        "denied": 0,
+        "unsecured": 0,
+        "referMag": 0,
+        "pricedCount": 0,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "p90": null
+      },
+      "murder": {
+        "total": 248,
+        "denied": 49,
+        "unsecured": 0,
+        "referMag": 22,
+        "pricedCount": 168,
+        "p25": 100000,
+        "median": 200000,
+        "p75": 350000,
+        "p90": 500000
+      },
+      "sexassault": {
+        "total": 206,
+        "denied": 28,
+        "unsecured": -1,
+        "referMag": 26,
+        "pricedCount": 152,
+        "p25": 30000,
+        "median": 50000,
+        "p75": 75000,
+        "p90": 100000
+      },
+      "childinj": {
+        "total": 650,
+        "denied": 56,
+        "unsecured": -1,
+        "referMag": 40,
+        "pricedCount": 549,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 20000,
+        "p90": 50000
+      }
+    },
+    "y2022": {
+      "all": {
+        "total": 93786,
+        "denied": 7776,
+        "unsecured": 23529,
+        "referMag": 5365,
+        "pricedCount": 80403,
+        "p25": 100,
+        "median": 2000,
+        "p75": 10000,
+        "p90": 40000
+      },
+      "allMisd": {
+        "total": 46382,
+        "denied": 91,
+        "unsecured": 22771,
+        "referMag": 1086,
+        "pricedCount": 45148,
+        "p25": 100,
+        "median": 100,
+        "p75": 1001,
+        "p90": 5000
+      },
+      "allFel": {
+        "total": 45113,
+        "denied": 6763,
+        "unsecured": 730,
+        "referMag": 3892,
+        "pricedCount": 34390,
+        "p25": 5000,
+        "median": 15000,
+        "p75": 35000,
+        "p90": 75000
+      },
+      "dwichild": {
+        "total": 319,
+        "denied": 78,
+        "unsecured": -1,
+        "referMag": -1,
+        "pricedCount": 238,
+        "p25": 1500,
+        "median": 5000,
+        "p75": 10000,
+        "p90": 20000
+      },
+      "dwi3": {
+        "total": 966,
+        "denied": 268,
+        "unsecured": -1,
+        "referMag": 24,
+        "pricedCount": 674,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "dwi2": {
+        "total": 1752,
+        "denied": 12,
+        "unsecured": 796,
+        "referMag": 25,
+        "pricedCount": 1714,
+        "p25": 100,
+        "median": 500,
+        "p75": 2378,
+        "p90": 5000
+      },
+      "dwi15": {
+        "total": 2412,
+        "denied": -1,
+        "unsecured": 1862,
+        "referMag": 10,
+        "pricedCount": 2395,
+        "p25": 100,
+        "median": 100,
+        "p75": 101,
+        "p90": 1505
+      },
+      "dwi1": {
+        "total": 6533,
+        "denied": 17,
+        "unsecured": 5028,
+        "referMag": 22,
+        "pricedCount": 6491,
+        "p25": 100,
+        "median": 100,
+        "p75": 100,
+        "p90": 1500
+      },
+      "afv": {
+        "total": 5609,
+        "denied": 14,
+        "unsecured": 98,
+        "referMag": 399,
+        "pricedCount": 5184,
+        "p25": 1000,
+        "median": 1500,
+        "p75": 3000,
+        "p90": 5000
+      },
+      "strangle": {
+        "total": 1820,
+        "denied": 191,
+        "unsecured": 24,
+        "referMag": 109,
+        "pricedCount": 1519,
+        "p25": 10000,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 50000
+      },
+      "fvprior": {
+        "total": 1559,
+        "denied": 172,
+        "unsecured": 12,
+        "referMag": 108,
+        "pricedCount": 1279,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 75000
+      },
+      "assault": {
+        "total": 2172,
+        "denied": -1,
+        "unsecured": 1205,
+        "referMag": 33,
+        "pricedCount": 2132,
+        "p25": 100,
+        "median": 100,
+        "p75": 1000,
+        "p90": 5000
+      },
+      "aggassault": {
+        "total": 5353,
+        "denied": 511,
+        "unsecured": 19,
+        "referMag": 371,
+        "pricedCount": 4469,
+        "p25": 15000,
+        "median": 30000,
+        "p75": 50000,
+        "p90": 75000
+      },
+      "threat": {
+        "total": 1207,
+        "denied": -1,
+        "unsecured": 34,
+        "referMag": 94,
+        "pricedCount": 1109,
+        "p25": 1000,
+        "median": 1501,
+        "p75": 5000,
+        "p90": 5010
+      },
+      "pg1small": {
+        "total": 3210,
+        "denied": 531,
+        "unsecured": 145,
+        "referMag": 241,
+        "pricedCount": 2438,
+        "p25": 1500,
+        "median": 5000,
+        "p75": 10000,
+        "p90": 15000
+      },
+      "pg1mid": {
+        "total": 1805,
+        "denied": 350,
+        "unsecured": 68,
+        "referMag": 126,
+        "pricedCount": 1328,
+        "p25": 2500,
+        "median": 5000,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "pg1high": {
+        "total": 1231,
+        "denied": 271,
+        "unsecured": 51,
+        "referMag": 105,
+        "pricedCount": 855,
+        "p25": 7500,
+        "median": 15000,
+        "p75": 25000,
+        "p90": 50000
+      },
+      "theftlow": {
+        "total": 2376,
+        "denied": -1,
+        "unsecured": 1257,
+        "referMag": 24,
+        "pricedCount": 2346,
+        "p25": 100,
+        "median": 100,
+        "p75": 500,
+        "p90": 2000
+      },
+      "theftmid": {
+        "total": 691,
+        "denied": -1,
+        "unsecured": 322,
+        "referMag": 12,
+        "pricedCount": 677,
+        "p25": 100,
+        "median": 103,
+        "p75": 1001,
+        "p90": 3010
+      },
+      "theftfel": {
+        "total": 1042,
+        "denied": 201,
+        "unsecured": 45,
+        "referMag": 103,
+        "pricedCount": 738,
+        "p25": 2500,
+        "median": 7500,
+        "p75": 15000,
+        "p90": 30000
+      },
+      "carry": {
+        "total": 4228,
+        "denied": 91,
+        "unsecured": 2606,
+        "referMag": 81,
+        "pricedCount": 4054,
+        "p25": 100,
+        "median": 100,
+        "p75": 1001,
+        "p90": 10000
+      },
+      "felongun": {
+        "total": 1809,
+        "denied": 324,
+        "unsecured": -1,
+        "referMag": 139,
+        "pricedCount": 1346,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 50000,
+        "p90": 75000
+      },
+      "evadefoot": {
+        "total": 1730,
+        "denied": -1,
+        "unsecured": 723,
+        "referMag": 35,
+        "pricedCount": 1693,
+        "p25": 100,
+        "median": 200,
+        "p75": 1000,
+        "p90": 5000
+      },
+      "evadeveh": {
+        "total": 2010,
+        "denied": 393,
+        "unsecured": -1,
+        "referMag": 139,
+        "pricedCount": 1476,
+        "p25": 5000,
+        "median": 10000,
+        "p75": 25000,
+        "p90": 50000
+      },
+      "uumv": {
+        "total": 1475,
+        "denied": 300,
+        "unsecured": 35,
+        "referMag": 207,
+        "pricedCount": 968,
+        "p25": 3000,
+        "median": 10000,
+        "p75": 20000,
+        "p90": 35000
+      },
+      "burghab": {
+        "total": 815,
+        "denied": 90,
+        "unsecured": -1,
+        "referMag": 71,
+        "pricedCount": 653,
+        "p25": 15000,
+        "median": 30000,
+        "p75": 50000,
+        "p90": 75000
+      },
+      "robbery": {
+        "total": 844,
+        "denied": 138,
+        "unsecured": -1,
+        "referMag": 78,
+        "pricedCount": 628,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 40000,
+        "p90": 71500
+      },
+      "aggrob": {
+        "total": 1402,
+        "denied": 176,
+        "unsecured": -1,
+        "referMag": 114,
+        "pricedCount": 1110,
+        "p25": 40000,
+        "median": 60000,
+        "p75": 100000,
+        "p90": 175000
+      },
+      "orgcrime": {
+        "total": 244,
+        "denied": 38,
+        "unsecured": -1,
+        "referMag": 16,
+        "pricedCount": 190,
+        "p25": 10000,
+        "median": 20000,
+        "p75": 50000,
+        "p90": 82000
+      },
+      "solicitation": {
+        "total": 0,
+        "denied": 0,
+        "unsecured": 0,
+        "referMag": 0,
+        "pricedCount": 0,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "p90": null
+      },
+      "murder": {
+        "total": 273,
+        "denied": 62,
+        "unsecured": 0,
+        "referMag": 22,
+        "pricedCount": 177,
+        "p25": 100000,
+        "median": 200000,
+        "p75": 350000,
+        "p90": 500000
+      },
+      "sexassault": {
+        "total": 120,
+        "denied": -1,
+        "unsecured": -1,
+        "referMag": 14,
+        "pricedCount": 99,
+        "p25": 25000,
+        "median": 45000,
+        "p75": 75000,
+        "p90": 150000
+      },
+      "childinj": {
+        "total": 514,
+        "denied": 44,
+        "unsecured": -1,
+        "referMag": 31,
+        "pricedCount": 435,
+        "p25": 7500,
+        "median": 15000,
+        "p75": 30000,
+        "p90": 50000
+      }
+    }
+  }
+}

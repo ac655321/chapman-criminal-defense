@@ -1,0 +1,1263 @@
+{
+  "asOf": "December 12, 2026",
+  "totalCourts": 29,
+  "establishedCourts": 23,
+  "baseline": {
+    "recentFilings": 88145,
+    "recentDisposed": 66771,
+    "dismissalPct": 54.5,
+    "pureDismissalPct": 53,
+    "noBillPct": 1.4,
+    "noBillCount": 949,
+    "deferredSharePct": 12.8,
+    "convictionPct": 32.7,
+    "medianBond": 15000,
+    "p25Bond": 7500,
+    "p75Bond": 35000,
+    "juryVerdicts": 868,
+    "deferredLifecycle": {
+      "placed": 20250,
+      "resolved": 15172,
+      "compPct": 53.3,
+      "revPct": 36.6,
+      "unsatPct": 10.1,
+      "openPct": 23.2
+    }
+  },
+  "courts": [
+    {
+      "court": "174",
+      "name": "174th District Court",
+      "isNewer": false,
+      "recentFilings": 3082,
+      "recentDisposed": 2051,
+      "dismissalPct": 53,
+      "pureDismissalPct": 51.7,
+      "noBillCount": 27,
+      "noBillPct": 1.3,
+      "deferredSharePct": 11.5,
+      "convictionPct": 35.5,
+      "bondCount": 2524,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 50000,
+      "juryVerdicts": 35,
+      "deferredLifecycle": {
+        "placed": 802,
+        "resolved": 549,
+        "compPct": 49.7,
+        "revPct": 45.7,
+        "unsatPct": 4.6,
+        "openPct": 29.1
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 483
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 307
+        },
+        {
+          "label": "Felony Theft",
+          "count": 282
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 171
+        }
+      ]
+    },
+    {
+      "court": "176",
+      "name": "176th District Court",
+      "isNewer": false,
+      "recentFilings": 3046,
+      "recentDisposed": 2317,
+      "dismissalPct": 54,
+      "pureDismissalPct": 52.9,
+      "noBillCount": 27,
+      "noBillPct": 1.2,
+      "deferredSharePct": 11,
+      "convictionPct": 34.9,
+      "bondCount": 2356,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 40000,
+      "juryVerdicts": 20,
+      "deferredLifecycle": {
+        "placed": 864,
+        "resolved": 609,
+        "compPct": 41.4,
+        "revPct": 52.5,
+        "unsatPct": 6.1,
+        "openPct": 28.5
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 470
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 368
+        },
+        {
+          "label": "Felony Theft",
+          "count": 267
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 139
+        }
+      ]
+    },
+    {
+      "court": "177",
+      "name": "177th District Court",
+      "isNewer": false,
+      "recentFilings": 3063,
+      "recentDisposed": 2143,
+      "dismissalPct": 54.4,
+      "pureDismissalPct": 52.8,
+      "noBillCount": 35,
+      "noBillPct": 1.6,
+      "deferredSharePct": 14.7,
+      "convictionPct": 30.8,
+      "bondCount": 2509,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 50000,
+      "juryVerdicts": 26,
+      "deferredLifecycle": {
+        "placed": 792,
+        "resolved": 604,
+        "compPct": 44.2,
+        "revPct": 40.6,
+        "unsatPct": 15.2,
+        "openPct": 21.7
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 502
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 310
+        },
+        {
+          "label": "Felony Theft",
+          "count": 287
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 152
+        }
+      ]
+    },
+    {
+      "court": "178",
+      "name": "178th District Court",
+      "isNewer": false,
+      "recentFilings": 3045,
+      "recentDisposed": 2361,
+      "dismissalPct": 52,
+      "pureDismissalPct": 50.5,
+      "noBillCount": 35,
+      "noBillPct": 1.5,
+      "deferredSharePct": 15.2,
+      "convictionPct": 32.9,
+      "bondCount": 2341,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 35000,
+      "juryVerdicts": 32,
+      "deferredLifecycle": {
+        "placed": 1119,
+        "resolved": 899,
+        "compPct": 46.8,
+        "revPct": 36.9,
+        "unsatPct": 16.2,
+        "openPct": 17.8
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 478
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 321
+        },
+        {
+          "label": "Felony Theft",
+          "count": 268
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 161
+        }
+      ]
+    },
+    {
+      "court": "179",
+      "name": "179th District Court",
+      "isNewer": false,
+      "recentFilings": 3048,
+      "recentDisposed": 2334,
+      "dismissalPct": 56.1,
+      "pureDismissalPct": 55.4,
+      "noBillCount": 16,
+      "noBillPct": 0.7,
+      "deferredSharePct": 12.6,
+      "convictionPct": 31.3,
+      "bondCount": 2315,
+      "medianBond": 15000,
+      "p25Bond": 5000,
+      "p75Bond": 35000,
+      "juryVerdicts": 26,
+      "deferredLifecycle": {
+        "placed": 824,
+        "resolved": 628,
+        "compPct": 55.6,
+        "revPct": 38.1,
+        "unsatPct": 6.4,
+        "openPct": 22.7
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 492
+        },
+        {
+          "label": "Felony Theft",
+          "count": 363
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 321
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 157
+        }
+      ]
+    },
+    {
+      "court": "180",
+      "name": "180th District Court",
+      "isNewer": false,
+      "recentFilings": 3066,
+      "recentDisposed": 2322,
+      "dismissalPct": 51.1,
+      "pureDismissalPct": 49.5,
+      "noBillCount": 37,
+      "noBillPct": 1.6,
+      "deferredSharePct": 14,
+      "convictionPct": 34.8,
+      "bondCount": 2512,
+      "medianBond": 20000,
+      "p25Bond": 8500,
+      "p75Bond": 40000,
+      "juryVerdicts": 39,
+      "deferredLifecycle": {
+        "placed": 802,
+        "resolved": 621,
+        "compPct": 60.7,
+        "revPct": 22.9,
+        "unsatPct": 16.4,
+        "openPct": 20.3
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 526
+        },
+        {
+          "label": "Felony Theft",
+          "count": 338
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 317
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 140
+        }
+      ]
+    },
+    {
+      "court": "182",
+      "name": "182nd District Court",
+      "isNewer": false,
+      "recentFilings": 3087,
+      "recentDisposed": 2381,
+      "dismissalPct": 57.4,
+      "pureDismissalPct": 56,
+      "noBillCount": 34,
+      "noBillPct": 1.4,
+      "deferredSharePct": 12,
+      "convictionPct": 30.6,
+      "bondCount": 2442,
+      "medianBond": 15000,
+      "p25Bond": 6500,
+      "p75Bond": 40000,
+      "juryVerdicts": 28,
+      "deferredLifecycle": {
+        "placed": 791,
+        "resolved": 648,
+        "compPct": 61.4,
+        "revPct": 29.3,
+        "unsatPct": 9.3,
+        "openPct": 16.1
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 557
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 363
+        },
+        {
+          "label": "Felony Theft",
+          "count": 218
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 174
+        }
+      ]
+    },
+    {
+      "court": "183",
+      "name": "183rd District Court",
+      "isNewer": false,
+      "recentFilings": 3033,
+      "recentDisposed": 2421,
+      "dismissalPct": 54.2,
+      "pureDismissalPct": 53,
+      "noBillCount": 29,
+      "noBillPct": 1.2,
+      "deferredSharePct": 12.4,
+      "convictionPct": 33.4,
+      "bondCount": 2522,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 35000,
+      "juryVerdicts": 37,
+      "deferredLifecycle": {
+        "placed": 904,
+        "resolved": 689,
+        "compPct": 55.6,
+        "revPct": 34.1,
+        "unsatPct": 10.3,
+        "openPct": 21.1
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 485
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 326
+        },
+        {
+          "label": "Felony Theft",
+          "count": 298
+        },
+        {
+          "label": "Evading Arrest in a Vehicle",
+          "count": 151
+        }
+      ]
+    },
+    {
+      "court": "184",
+      "name": "184th District Court",
+      "isNewer": false,
+      "recentFilings": 3073,
+      "recentDisposed": 2370,
+      "dismissalPct": 57.6,
+      "pureDismissalPct": 56.1,
+      "noBillCount": 34,
+      "noBillPct": 1.4,
+      "deferredSharePct": 12.9,
+      "convictionPct": 29.5,
+      "bondCount": 2398,
+      "medianBond": 15000,
+      "p25Bond": 5000,
+      "p75Bond": 35000,
+      "juryVerdicts": 36,
+      "deferredLifecycle": {
+        "placed": 955,
+        "resolved": 765,
+        "compPct": 58.4,
+        "revPct": 38.7,
+        "unsatPct": 2.9,
+        "openPct": 18.3
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 495
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 333
+        },
+        {
+          "label": "Felony Theft",
+          "count": 300
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 139
+        }
+      ]
+    },
+    {
+      "court": "185",
+      "name": "185th District Court",
+      "isNewer": false,
+      "recentFilings": 3102,
+      "recentDisposed": 2419,
+      "dismissalPct": 57.6,
+      "pureDismissalPct": 56.2,
+      "noBillCount": 33,
+      "noBillPct": 1.4,
+      "deferredSharePct": 11.1,
+      "convictionPct": 31.3,
+      "bondCount": 2481,
+      "medianBond": 15000,
+      "p25Bond": 5000,
+      "p75Bond": 30000,
+      "juryVerdicts": 45,
+      "deferredLifecycle": {
+        "placed": 906,
+        "resolved": 746,
+        "compPct": 51.3,
+        "revPct": 42.4,
+        "unsatPct": 6.3,
+        "openPct": 15.9
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 522
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 331
+        },
+        {
+          "label": "Felony Theft",
+          "count": 289
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 154
+        }
+      ]
+    },
+    {
+      "court": "208",
+      "name": "208th District Court",
+      "isNewer": false,
+      "recentFilings": 3080,
+      "recentDisposed": 2342,
+      "dismissalPct": 57.6,
+      "pureDismissalPct": 56.6,
+      "noBillCount": 23,
+      "noBillPct": 1,
+      "deferredSharePct": 11.3,
+      "convictionPct": 31.1,
+      "bondCount": 2453,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 30000,
+      "juryVerdicts": 32,
+      "deferredLifecycle": {
+        "placed": 916,
+        "resolved": 616,
+        "compPct": 54.4,
+        "revPct": 41.4,
+        "unsatPct": 4.2,
+        "openPct": 31.4
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 500
+        },
+        {
+          "label": "Felony Theft",
+          "count": 335
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 300
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "court": "209",
+      "name": "209th District Court",
+      "isNewer": false,
+      "recentFilings": 3063,
+      "recentDisposed": 2313,
+      "dismissalPct": 57.5,
+      "pureDismissalPct": 55.5,
+      "noBillCount": 47,
+      "noBillPct": 2,
+      "deferredSharePct": 10.4,
+      "convictionPct": 32.1,
+      "bondCount": 2484,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 30000,
+      "juryVerdicts": 26,
+      "deferredLifecycle": {
+        "placed": 719,
+        "resolved": 563,
+        "compPct": 53.8,
+        "revPct": 36.8,
+        "unsatPct": 9.4,
+        "openPct": 19.5
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 506
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 371
+        },
+        {
+          "label": "Felony Theft",
+          "count": 278
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 154
+        }
+      ]
+    },
+    {
+      "court": "228",
+      "name": "228th District Court",
+      "isNewer": false,
+      "recentFilings": 3064,
+      "recentDisposed": 2121,
+      "dismissalPct": 53.2,
+      "pureDismissalPct": 52.2,
+      "noBillCount": 21,
+      "noBillPct": 1,
+      "deferredSharePct": 11.4,
+      "convictionPct": 35.4,
+      "bondCount": 2446,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 30000,
+      "juryVerdicts": 45,
+      "deferredLifecycle": {
+        "placed": 897,
+        "resolved": 680,
+        "compPct": 45.3,
+        "revPct": 41.5,
+        "unsatPct": 13.2,
+        "openPct": 22.9
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 471
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 344
+        },
+        {
+          "label": "Felony Theft",
+          "count": 260
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 159
+        }
+      ]
+    },
+    {
+      "court": "230",
+      "name": "230th District Court",
+      "isNewer": false,
+      "recentFilings": 3070,
+      "recentDisposed": 2190,
+      "dismissalPct": 55.3,
+      "pureDismissalPct": 54.2,
+      "noBillCount": 25,
+      "noBillPct": 1.1,
+      "deferredSharePct": 11.9,
+      "convictionPct": 32.8,
+      "bondCount": 2584,
+      "medianBond": 15000,
+      "p25Bond": 5000,
+      "p75Bond": 30000,
+      "juryVerdicts": 38,
+      "deferredLifecycle": {
+        "placed": 1000,
+        "resolved": 702,
+        "compPct": 55.6,
+        "revPct": 34.6,
+        "unsatPct": 9.8,
+        "openPct": 27.8
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 478
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 350
+        },
+        {
+          "label": "Felony Theft",
+          "count": 295
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 139
+        }
+      ]
+    },
+    {
+      "court": "232",
+      "name": "232nd District Court",
+      "isNewer": false,
+      "recentFilings": 3080,
+      "recentDisposed": 2306,
+      "dismissalPct": 57.5,
+      "pureDismissalPct": 56.5,
+      "noBillCount": 23,
+      "noBillPct": 1,
+      "deferredSharePct": 12.4,
+      "convictionPct": 30.1,
+      "bondCount": 2427,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 30000,
+      "juryVerdicts": 15,
+      "deferredLifecycle": {
+        "placed": 884,
+        "resolved": 593,
+        "compPct": 49.1,
+        "revPct": 30.7,
+        "unsatPct": 20.2,
+        "openPct": 30.7
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 532
+        },
+        {
+          "label": "Felony Theft",
+          "count": 321
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 315
+        },
+        {
+          "label": "Evading Arrest in a Vehicle",
+          "count": 140
+        }
+      ]
+    },
+    {
+      "court": "248",
+      "name": "248th District Court",
+      "isNewer": false,
+      "recentFilings": 3048,
+      "recentDisposed": 2227,
+      "dismissalPct": 49.7,
+      "pureDismissalPct": 48.4,
+      "noBillCount": 28,
+      "noBillPct": 1.3,
+      "deferredSharePct": 12.6,
+      "convictionPct": 37.7,
+      "bondCount": 2576,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 35000,
+      "juryVerdicts": 38,
+      "deferredLifecycle": {
+        "placed": 983,
+        "resolved": 721,
+        "compPct": 52.6,
+        "revPct": 41.2,
+        "unsatPct": 6.2,
+        "openPct": 24.5
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 482
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 334
+        },
+        {
+          "label": "Felony Theft",
+          "count": 283
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 143
+        }
+      ]
+    },
+    {
+      "court": "262",
+      "name": "262nd District Court",
+      "isNewer": false,
+      "recentFilings": 3092,
+      "recentDisposed": 2277,
+      "dismissalPct": 55.8,
+      "pureDismissalPct": 53.9,
+      "noBillCount": 42,
+      "noBillPct": 1.8,
+      "deferredSharePct": 13,
+      "convictionPct": 31.2,
+      "bondCount": 2474,
+      "medianBond": 15000,
+      "p25Bond": 5000,
+      "p75Bond": 30000,
+      "juryVerdicts": 31,
+      "deferredLifecycle": {
+        "placed": 787,
+        "resolved": 511,
+        "compPct": 58.5,
+        "revPct": 32.1,
+        "unsatPct": 9.4,
+        "openPct": 32.7
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 536
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 339
+        },
+        {
+          "label": "Felony Theft",
+          "count": 320
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 148
+        }
+      ]
+    },
+    {
+      "court": "263",
+      "name": "263rd District Court",
+      "isNewer": false,
+      "recentFilings": 3070,
+      "recentDisposed": 2337,
+      "dismissalPct": 58.8,
+      "pureDismissalPct": 58,
+      "noBillCount": 18,
+      "noBillPct": 0.8,
+      "deferredSharePct": 10.4,
+      "convictionPct": 30.8,
+      "bondCount": 2394,
+      "medianBond": 10000,
+      "p25Bond": 5000,
+      "p75Bond": 20000,
+      "juryVerdicts": 18,
+      "deferredLifecycle": {
+        "placed": 945,
+        "resolved": 725,
+        "compPct": 68.3,
+        "revPct": 21.7,
+        "unsatPct": 10.1,
+        "openPct": 21.6
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 492
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 346
+        },
+        {
+          "label": "Felony Theft",
+          "count": 291
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 158
+        }
+      ]
+    },
+    {
+      "court": "337",
+      "name": "337th District Court",
+      "isNewer": false,
+      "recentFilings": 3041,
+      "recentDisposed": 2349,
+      "dismissalPct": 54,
+      "pureDismissalPct": 52.2,
+      "noBillCount": 42,
+      "noBillPct": 1.8,
+      "deferredSharePct": 13.6,
+      "convictionPct": 32.4,
+      "bondCount": 2549,
+      "medianBond": 15000,
+      "p25Bond": 5000,
+      "p75Bond": 30000,
+      "juryVerdicts": 27,
+      "deferredLifecycle": {
+        "placed": 878,
+        "resolved": 664,
+        "compPct": 50,
+        "revPct": 41.6,
+        "unsatPct": 8.4,
+        "openPct": 23.1
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 517
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 371
+        },
+        {
+          "label": "Felony Theft",
+          "count": 264
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 167
+        }
+      ]
+    },
+    {
+      "court": "338",
+      "name": "338th District Court",
+      "isNewer": false,
+      "recentFilings": 3073,
+      "recentDisposed": 2203,
+      "dismissalPct": 53.7,
+      "pureDismissalPct": 52.2,
+      "noBillCount": 33,
+      "noBillPct": 1.5,
+      "deferredSharePct": 13.3,
+      "convictionPct": 33,
+      "bondCount": 2643,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 40000,
+      "juryVerdicts": 25,
+      "deferredLifecycle": {
+        "placed": 734,
+        "resolved": 519,
+        "compPct": 61.1,
+        "revPct": 32.4,
+        "unsatPct": 6.6,
+        "openPct": 28.1
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 485
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 364
+        },
+        {
+          "label": "Felony Theft",
+          "count": 328
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 135
+        }
+      ]
+    },
+    {
+      "court": "339",
+      "name": "339th District Court",
+      "isNewer": false,
+      "recentFilings": 2692,
+      "recentDisposed": 2053,
+      "dismissalPct": 58.9,
+      "pureDismissalPct": 57.6,
+      "noBillCount": 27,
+      "noBillPct": 1.3,
+      "deferredSharePct": 13.9,
+      "convictionPct": 27,
+      "bondCount": 2073,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 30000,
+      "juryVerdicts": 33,
+      "deferredLifecycle": {
+        "placed": 1108,
+        "resolved": 863,
+        "compPct": 57.1,
+        "revPct": 28.5,
+        "unsatPct": 14.4,
+        "openPct": 19.4
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 399
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 315
+        },
+        {
+          "label": "Felony Theft",
+          "count": 244
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 115
+        }
+      ]
+    },
+    {
+      "court": "351",
+      "name": "351st District Court",
+      "isNewer": false,
+      "recentFilings": 2785,
+      "recentDisposed": 1912,
+      "dismissalPct": 58.3,
+      "pureDismissalPct": 57.3,
+      "noBillCount": 20,
+      "noBillPct": 1,
+      "deferredSharePct": 15.3,
+      "convictionPct": 26.3,
+      "bondCount": 2295,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 40000,
+      "juryVerdicts": 21,
+      "deferredLifecycle": {
+        "placed": 865,
+        "resolved": 636,
+        "compPct": 52,
+        "revPct": 27,
+        "unsatPct": 20.9,
+        "openPct": 24.6
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 393
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 362
+        },
+        {
+          "label": "Felony Theft",
+          "count": 231
+        },
+        {
+          "label": "Evading Arrest in a Vehicle",
+          "count": 110
+        }
+      ]
+    },
+    {
+      "court": "482",
+      "name": "482nd District Court",
+      "isNewer": false,
+      "recentFilings": 3069,
+      "recentDisposed": 2547,
+      "dismissalPct": 54.2,
+      "pureDismissalPct": 52,
+      "noBillCount": 55,
+      "noBillPct": 2.2,
+      "deferredSharePct": 11.9,
+      "convictionPct": 33.8,
+      "bondCount": 2489,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 40000,
+      "juryVerdicts": 46,
+      "deferredLifecycle": {
+        "placed": 775,
+        "resolved": 621,
+        "compPct": 41.9,
+        "revPct": 54.6,
+        "unsatPct": 3.5,
+        "openPct": 18.5
+      },
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 448
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 347
+        },
+        {
+          "label": "Felony Theft",
+          "count": 311
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 163
+        }
+      ]
+    },
+    {
+      "court": "486",
+      "name": "486th District Court",
+      "isNewer": true,
+      "recentFilings": 3046,
+      "recentDisposed": 2495,
+      "dismissalPct": 51.8,
+      "pureDismissalPct": 50.2,
+      "noBillCount": 39,
+      "noBillPct": 1.6,
+      "deferredSharePct": 10.8,
+      "convictionPct": 37.4,
+      "bondCount": 2469,
+      "medianBond": 20000,
+      "p25Bond": 8000,
+      "p75Bond": 40000,
+      "juryVerdicts": 19,
+      "deferredLifecycle": null,
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 499
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 337
+        },
+        {
+          "label": "Felony Theft",
+          "count": 275
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 152
+        }
+      ]
+    },
+    {
+      "court": "487",
+      "name": "487th District Court",
+      "isNewer": true,
+      "recentFilings": 3075,
+      "recentDisposed": 2262,
+      "dismissalPct": 55.6,
+      "pureDismissalPct": 54.1,
+      "noBillCount": 35,
+      "noBillPct": 1.5,
+      "deferredSharePct": 14.1,
+      "convictionPct": 30.3,
+      "bondCount": 2541,
+      "medianBond": 15000,
+      "p25Bond": 7500,
+      "p75Bond": 30000,
+      "juryVerdicts": 32,
+      "deferredLifecycle": null,
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 492
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 359
+        },
+        {
+          "label": "Felony Theft",
+          "count": 300
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 144
+        }
+      ]
+    },
+    {
+      "court": "488",
+      "name": "488th District Court",
+      "isNewer": true,
+      "recentFilings": 3028,
+      "recentDisposed": 2751,
+      "dismissalPct": 51,
+      "pureDismissalPct": 49.3,
+      "noBillCount": 48,
+      "noBillPct": 1.7,
+      "deferredSharePct": 14.4,
+      "convictionPct": 34.5,
+      "bondCount": 2287,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 50000,
+      "juryVerdicts": 19,
+      "deferredLifecycle": null,
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 515
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 312
+        },
+        {
+          "label": "Felony Theft",
+          "count": 302
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 146
+        }
+      ]
+    },
+    {
+      "court": "495",
+      "name": "495th District Court",
+      "isNewer": true,
+      "recentFilings": 3019,
+      "recentDisposed": 2410,
+      "dismissalPct": 51,
+      "pureDismissalPct": 49.1,
+      "noBillCount": 46,
+      "noBillPct": 1.9,
+      "deferredSharePct": 15.6,
+      "convictionPct": 33.4,
+      "bondCount": 2458,
+      "medianBond": 20000,
+      "p25Bond": 10000,
+      "p75Bond": 50000,
+      "juryVerdicts": 18,
+      "deferredLifecycle": null,
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 534
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 309
+        },
+        {
+          "label": "Felony Theft",
+          "count": 299
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 154
+        }
+      ]
+    },
+    {
+      "court": "496",
+      "name": "496th District Court",
+      "isNewer": true,
+      "recentFilings": 3041,
+      "recentDisposed": 2300,
+      "dismissalPct": 50.6,
+      "pureDismissalPct": 49.2,
+      "noBillCount": 32,
+      "noBillPct": 1.4,
+      "deferredSharePct": 15,
+      "convictionPct": 34.3,
+      "bondCount": 2479,
+      "medianBond": 20000,
+      "p25Bond": 8500,
+      "p75Bond": 50000,
+      "juryVerdicts": 29,
+      "deferredLifecycle": null,
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 500
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 323
+        },
+        {
+          "label": "Felony Theft",
+          "count": 285
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 161
+        }
+      ]
+    },
+    {
+      "court": "497",
+      "name": "497th District Court",
+      "isNewer": true,
+      "recentFilings": 3064,
+      "recentDisposed": 2257,
+      "dismissalPct": 48.8,
+      "pureDismissalPct": 47.1,
+      "noBillCount": 38,
+      "noBillPct": 1.7,
+      "deferredSharePct": 12,
+      "convictionPct": 39.2,
+      "bondCount": 2509,
+      "medianBond": 17500,
+      "p25Bond": 8500,
+      "p75Bond": 35000,
+      "juryVerdicts": 32,
+      "deferredLifecycle": null,
+      "topOffenses": [
+        {
+          "label": "Controlled Substance Possession (PG 1)",
+          "count": 488
+        },
+        {
+          "label": "Felony Theft",
+          "count": 298
+        },
+        {
+          "label": "Aggravated Assault",
+          "count": 287
+        },
+        {
+          "label": "Family Assault — Impeding Breath",
+          "count": 170
+        }
+      ]
+    }
+  ]
+}
